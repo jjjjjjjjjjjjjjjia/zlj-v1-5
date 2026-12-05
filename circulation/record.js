@@ -19,8 +19,8 @@ window.ArchiveTimeline=(()=>{
     const catalog=await RecordArchive.catalogPhotos();
     if(!catalog.some(item=>item.id===p.id))throw Error('This image is stored in your browser. Sharing it requires the online image version server.');
     if(id!==epoch)return;
-    const url=new URL('images.html',location.href);
-    url.hash=p.id;
+    const url=new URL('share.html',location.href);
+    url.searchParams.set('photo',p.id);
     api.shareLinks(links,url.href);
     links.firstChild.before(el('span','Public original image'));
     return;

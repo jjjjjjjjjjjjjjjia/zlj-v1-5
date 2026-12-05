@@ -1,21 +1,24 @@
 'use strict';
 const $=s=>document.querySelector(s), api=Circulation, canvas=$('#art'), ctx=canvas.getContext('2d',{willReadFrequently:true});
+const params=new URLSearchParams(location.search);
+const publicPhoto=params.has('s')?null:params.get('photo');
+const previewNotice='You can preview edits here. Saving and sharing edited versions requires the online image version server.';
 const original={brightness:100,contrast:100,saturation:100,clarity:0,temperature:0,tint:0,tone:'Original',opacity:100,pixelScale:100,resolution:100,noise:0,cropWidth:100,cropHeight:100,cropX:50,cropY:50,rotate:'0',marks:[]};
 let state=structuredClone(original),past=[],future=[],version,source,busy=false,requestId,failedPayload,frame,zoom=100,stroke,baseline;
 const ranges={}, fields={}, message=(text,error=false)=>{const status=$('#message');status.textContent=text;status.dataset.error=String(error)};
 function changed(){return JSON.stringify(state)!==JSON.stringify(original);}
 function controls(){
  $('#undo').disabled=busy||!past.length;$('#redo').disabled=busy||!future.length;
- $('#reset').disabled=busy||!changed();$('#save').disabled=busy||!version||!changed();$('#resend').disabled=busy||!version;
- $('#resend').textContent=changed()?'Save & share':'Share';
- $('#tools').disabled=busy||!version;$('#actor').disabled=busy;
+ $('#reset').disabled=busy||!changed();$('#save').disabled=busy||!version||!changed()||Boolean(publicPhoto);$('#resend').disabled=busy||!version||Boolean(publicPhoto&&changed());
+ $('#resend').textContent=changed()&&!publicPhoto?'Save & share':'Share';
+ $('#tools').disabled=busy||!version;$('#actor').disabled=busy||Boolean(publicPhoto);
 }
 function remember(previous){
  if(JSON.stringify(previous)===JSON.stringify(state))return;
  past.push(previous);if(past.length>70)past.shift();future=[];requestId=null;failedPayload=null;
- $('#share-links').replaceChildren();message('Unsaved changes');controls();
+ $('#share-links').replaceChildren();message(publicPhoto?previewNotice:'Unsaved changes');controls();
 }
-function restore(next){state=next;requestId=null;failedPayload=null;baseline=null;$('#share-links').replaceChildren();sync();render();controls();message(changed()?'Unsaved changes':'');}
+function restore(next){state=next;requestId=null;failedPayload=null;baseline=null;$('#share-links').replaceChildren();sync();render();controls();message(publicPhoto?previewNotice:changed()?'Unsaved changes':'');}
 $('#undo').onclick=()=>{future.push(structuredClone(state));restore(past.pop());};
 $('#redo').onclick=()=>{past.push(structuredClone(state));restore(future.pop());};
 $('#reset').onclick=()=>{const previous=structuredClone(state);restore(structuredClone(original));remember(previous);};
@@ -102,7 +105,29 @@ async function save(){
  version=next;source=im;state=structuredClone(original);past=[];future=[];requestId=null;failedPayload=null;info();sync();render();message('Saved '+$('#version').textContent.split(' · ')[0]);return url;
 }
 async function act(resend){if(busy)return;busy=true;controls();message(changed()?'Saving…':'Preparing link…');
- try{const savedUrl=await save();if(resend){api.shareLinks($('#share-links'),savedUrl||await api.share(version));message('Share this version');}}
+ try{
+  if(publicPhoto){
+   if(resend&&!changed())api.shareLinks($('#share-links'),location.href);
+   message(previewNotice);
+   return;
+  }
+  const savedUrl=await save();if(resend){api.shareLinks($('#share-links'),savedUrl||await api.share(version));message('Share this version');}}
  catch(e){message(e.message,true);}finally{busy=false;controls();}}
 $('#save').onclick=()=>act(false);$('#resend').onclick=()=>act(true);
-(async()=>{controls();try{version=await api.received(new URLSearchParams(location.search).get('s'));source=await image(version.imagePath);info();render();message('');}catch(e){version=null;message(e.message,true);}controls();})();
+(async()=>{
+ controls();
+ try{
+  if(publicPhoto){
+   const catalog=await RecordArchive.catalogPhotos();
+   const photo=catalog.find(item=>item.id===publicPhoto);
+   if(!photo?.src)throw Error('This public image could not be found.');
+   source=await image(photo.src);
+   version={title:photo.title,number:0,outputDimensions:{width:source.naturalWidth,height:source.naturalHeight}};
+  }else{
+   version=await api.received(params.get('s'));
+   source=await image(version.imagePath);
+  }
+  info();render();message(publicPhoto?previewNotice:'');
+ }catch(e){version=null;message(e.message,true);}
+ controls();
+})();
