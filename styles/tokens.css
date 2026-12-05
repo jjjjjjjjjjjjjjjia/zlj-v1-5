@@ -1,0 +1,39 @@
+@font-face {
+  font-family: Archivo;
+  src: url("../archive/fonts/Archivo.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Serif";
+  src: url("../archive/fonts/SourceSerif4.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+:root {
+  color-scheme: dark;
+  --page: #111111;
+  --surface: #191919;
+  --surface-raised: #242424;
+  --border: #393939;
+  --control-border: #626262;
+  --text: #e8e8e8;
+  --secondary: #adadad;
+  --focus: #f2f2f2;
+  --ui: Archivo, Arial, sans-serif;
+  --reading: "Source Serif", Georgia, serif;
+  --caption: 12px;
+  --body-size: 14px;
+  --section-size: 15px;
+  --modal-size: 24px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --corner: 4px;
+  --transition: 150ms ease;
+}

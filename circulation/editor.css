@@ -1,0 +1,34 @@
+* {box-sizing: border-box;}
+.share-editor {margin: 0; height: 100dvh; display: flex; flex-direction: column; background: var(--page); color: var(--text); font: 400 var(--body-size)/1.45 var(--ui);}
+.share-editor header {display: flex; align-items: center; justify-content: space-between; gap: var(--space-6); padding: var(--space-4) var(--space-8); border-bottom: 1px solid var(--border);}
+h1 {font-size: clamp(20px, 2vw, 28px); line-height: 1.2; letter-spacing: -.025em; margin: 4px 0 0; font-weight: 550;}
+small, header label, #message {font-size: var(--caption); color: var(--secondary);}
+header input {margin-left: var(--space-2); max-width: 180px;}
+main {flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0,1fr) clamp(280px,25vw,360px);}
+.stage {margin: var(--space-6); min-width: 0; min-height: 0; overflow: auto; display: grid; place-items: safe center;}
+canvas {display: block; touch-action: none;}
+aside {display: flex; flex-direction: column; overflow: auto; min-height: 0; padding: var(--space-4) var(--space-6); background: var(--surface); border-left: 1px solid var(--border);}
+fieldset {margin: 0; border: 0; padding: 0; min-width: 0;}
+#tools {min-height: 0; flex: 1; overflow-y: auto; padding: 4px;}
+details {border-bottom: 1px solid var(--border); padding: var(--space-3) 0;}
+summary {font-size: var(--section-size); font-weight: 550; cursor: pointer;}
+details label {display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 4px; margin-top: var(--space-3); font-size: 13px;}
+details input[type=range] {width: 100%; grid-column: 1/-1; height: 18px; margin: 0; cursor: pointer; accent-color: var(--text);}
+output {color: var(--secondary);}
+details :is(input:not([type=range]),select) {min-width: 0; max-width: 150px;}
+.history, footer, #share-links {display: flex; gap: var(--space-2); flex-wrap: wrap; margin-top: var(--space-3);}
+footer button {flex: 1;}
+.share-editor #save:enabled {color: var(--page); background: var(--text);}
+.share-editor button {cursor: pointer;}
+.share-editor button:disabled {cursor: default;}
+#message {margin: var(--space-2) 0 0;}
+#message[data-error=true] {color: var(--text); border-left: 2px solid currentColor; padding-left: 8px;}
+#share-links input {width: 100%;}
+a {color: inherit;}
+#share-links:empty,#message:empty {display: none;}
+@media(max-width:700px){
+ .share-editor header {align-items: start; flex-direction: column; gap: 8px; padding: 12px 16px;}
+ main {grid-template: minmax(120px, .85fr) minmax(180px, 1fr) / minmax(0,1fr);}
+ .stage {margin: 8px;}
+ aside {border: 0; border-top: 1px solid var(--border); padding: 8px 16px;}
+}

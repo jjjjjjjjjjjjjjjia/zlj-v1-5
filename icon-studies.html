@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Icon Studies — Image / Class Archive</title>
+<style>
+:root{color-scheme:dark;background:#151515;color:#f2f2ee;font:15px/1.5 Arial,sans-serif}
+body{box-sizing:border-box;margin:0 auto;padding:32px clamp(18px,5vw,72px);max-width:1360px}
+a{color:#f0d298;text-underline-offset:4px}h1{font-size:clamp(30px,5vw,58px);font-weight:400;letter-spacing:-.045em;margin:28px 0}
+h2{font-size:17px;font-weight:500;margin:0 0 16px}
+[data-icon-studies]{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+[data-spatial-studies]+.full-studies{margin-top:32px}
+section{padding:12px 0}
+ul{padding:0;list-style:none;margin:0 0 21px}
+li{display:grid;grid-template-columns:24px minmax(0,1fr);align-items:center;gap:12px;min-height:40px;font-size:15px}
+svg{width:24px;height:24px}
+.selected-icon-study{grid-column:1/-1}.selected-icon-study ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:18px}
+@media(max-width:760px){[data-icon-studies]{grid-template-columns:1fr}.selected-icon-study ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<script src="propagation-assets/icon-studies.js" defer></script>
+</head>
+<body><a href="index-of-class.html">Back to Image Circulation</a><h1>Circulation Icon Studies</h1><h2 id="spatial">Spatial Reconfiguration</h2><div data-icon-studies data-spatial-studies></div><h2 class="full-studies">Full icon sets</h2><main data-icon-studies></main></body>
+</html>

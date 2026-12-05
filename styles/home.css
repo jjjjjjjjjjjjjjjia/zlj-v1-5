@@ -1,0 +1,9 @@
+* {box-sizing: border-box;}
+.home {margin: 0; background: var(--page); color: var(--text); font-family: var(--ui);}
+.landing {min-height: 100svh; display: grid; align-content: center; max-width: 1440px; margin: auto; padding: var(--space-12) clamp(24px, 6vw, 88px);}
+.hero h1 {margin: 0; font: 620 clamp(48px, 5vw, 64px)/.99 var(--ui); letter-spacing: -.045em;}
+.intro {max-width: 42ch; margin: var(--space-6) 0; font: 400 clamp(17px, 1.45vw, 21px)/1.45 var(--reading); color: var(--secondary);}
+.entries {display: flex; flex-wrap: wrap; gap: var(--space-2);}
+.home .entry {display: inline-flex; align-items: center; text-decoration: none; min-height: 38px;}
+.home .entry.primary, .share-editor #save:enabled {background: var(--text); color: var(--page);}
+.home .entry.primary:hover {background: white;}

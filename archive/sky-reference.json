@@ -1,0 +1,2902 @@
+[
+  {
+    "id": "nasa-sky-KSC-20200715-PH-JBS01_0008",
+    "title": "Creative Photography - Sunrise",
+    "description": "Sunrise photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-ksc-20200715-ph-jbs01_0008.jpg",
+    "source": "https://images.nasa.gov/details/KSC-20200715-PH-JBS01_0008",
+    "author": "NASA/Ben Smegelsky",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunrise"
+    ],
+    "dateRecorded": "2020-07-15",
+    "year": "2020",
+    "region": "Earth",
+    "imported": {
+      "width": 426,
+      "height": 640,
+      "ratio": "213:320",
+      "format": "JPEG",
+      "bytes": 35000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2020-07-15"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/KSC-20200715-PH-JBS01_0008/KSC-20200715-PH-JBS01_0008~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-sts052-15-007",
+    "title": "Sunset",
+    "description": "Sunset photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-sts052-15-007.jpg",
+    "source": "https://images.nasa.gov/details/sts052-15-007",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunset"
+    ],
+    "dateRecorded": "1992-11-01",
+    "year": "1992",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 417,
+      "ratio": "640:417",
+      "format": "JPEG",
+      "bytes": 13000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "1992-11-01"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/sts052-15-007/sts052-15-007~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss071e364425",
+    "title": "Noctilucent clouds illuminated when the sun is below Earth's horizon",
+    "description": "Clouds photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss071e364425.jpg",
+    "source": "https://images.nasa.gov/details/iss071e364425",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Clouds"
+    ],
+    "dateRecorded": "2024-07-16",
+    "year": "2024",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 18000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2024-07-16"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss071e364425/iss071e364425~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-s45-32-014",
+    "title": "STS-45 Earth observation of the Aurora Australis or Southern Lights",
+    "description": "Aurora photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-s45-32-014.jpg",
+    "source": "https://images.nasa.gov/details/s45-32-014",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Aurora"
+    ],
+    "dateRecorded": "1992-04-02",
+    "year": "1992",
+    "region": "Earth",
+    "imported": {
+      "width": 444,
+      "height": 640,
+      "ratio": "111:160",
+      "format": "JPEG",
+      "bytes": 34000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "1992-04-02"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/s45-32-014/s45-32-014~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss074e0702651",
+    "title": "The aurora australis arcs above a swirling cloud formation over the Indian Ocean",
+    "description": "Clouds photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss074e0702651.jpg",
+    "source": "https://images.nasa.gov/details/iss074e0702651",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Clouds"
+    ],
+    "dateRecorded": "2026-06-05",
+    "year": "2026",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 20480
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2026-06-05"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss074e0702651/iss074e0702651~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss074e0089803",
+    "title": "Earth's thin blue atmosphere traces the planet's horizon above the Pacific Ocean",
+    "description": "Atmospheric Glow photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss074e0089803.jpg",
+    "source": "https://images.nasa.gov/details/iss074e0089803",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Atmospheric Glow"
+    ],
+    "dateRecorded": "2026-01-16",
+    "year": "2026",
+    "region": "Earth",
+    "imported": {
+      "width": 639,
+      "height": 359,
+      "ratio": "639:359",
+      "format": "JPEG",
+      "bytes": 22528
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2026-01-16"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss074e0089803/iss074e0089803~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss073e0332020",
+    "title": "Lightning illuminates the cloud tops of Tropical Storm Erick",
+    "description": "Storm Light photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss073e0332020.jpg",
+    "source": "https://images.nasa.gov/details/iss073e0332020",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Storm Light"
+    ],
+    "dateRecorded": "2025-06-20",
+    "year": "2025",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 11264
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2025-06-20"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss073e0332020/iss073e0332020~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-KSC-20170511-PH_KLS01_0056",
+    "title": "Countdown Clock at Sunrise",
+    "description": "Sunrise photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-ksc-20170511-ph_kls01_0056.jpg",
+    "source": "https://images.nasa.gov/details/KSC-20170511-PH_KLS01_0056",
+    "author": "NASA/Kim Shiflett",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunrise"
+    ],
+    "dateRecorded": "2017-05-11",
+    "year": "2017",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 27000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2017-05-11"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/KSC-20170511-PH_KLS01_0056/KSC-20170511-PH_KLS01_0056~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-S06-46-617",
+    "title": "Earth limb at sunset",
+    "description": "Sunset photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-s06-46-617.jpg",
+    "source": "https://images.nasa.gov/details/S06-46-617",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunset"
+    ],
+    "dateRecorded": "1983-04-04",
+    "year": "1983",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 640,
+      "ratio": "1:1",
+      "format": "JPEG",
+      "bytes": 12000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "1983-04-04"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/S06-46-617/S06-46-617~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-s36-07-012",
+    "title": "STS-36 Earth observation of sun beaming off cloud-covered ocean waters",
+    "description": "Clouds photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-s36-07-012.jpg",
+    "source": "https://images.nasa.gov/details/s36-07-012",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Clouds"
+    ],
+    "dateRecorded": "1990-03-03",
+    "year": "1990",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 416,
+      "ratio": "20:13",
+      "format": "JPEG",
+      "bytes": 36000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "1990-03-03"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/s36-07-012/s36-07-012~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss058e005282",
+    "title": "View of the Earth's limb with an aurora",
+    "description": "Aurora photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss058e005282.jpg",
+    "source": "https://images.nasa.gov/details/iss058e005282",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Aurora"
+    ],
+    "dateRecorded": "2019-01-18",
+    "year": "2019",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 36000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2019-01-18"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss058e005282/iss058e005282~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-as07-05-1644",
+    "title": "Cloud patterns as seen from the Apollo 7 spacecraft",
+    "description": "Clouds photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-as07-05-1644.jpg",
+    "source": "https://images.nasa.gov/details/as07-05-1644",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Clouds"
+    ],
+    "dateRecorded": "1968-10-13",
+    "year": "1968",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 637,
+      "ratio": "640:637",
+      "format": "JPEG",
+      "bytes": 39000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "1968-10-13"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/as07-05-1644/as07-05-1644~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss072e724819",
+    "title": "An atmospheric glow blankets Earth's horizon",
+    "description": "Atmospheric Glow photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss072e724819.jpg",
+    "source": "https://images.nasa.gov/details/iss072e724819",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Atmospheric Glow"
+    ],
+    "dateRecorded": "2025-03-05",
+    "year": "2025",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 14336
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2025-03-05"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss072e724819/iss072e724819~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss073e0251575",
+    "title": "Indonesian city lights and lightning storms streak below",
+    "description": "Storm Light photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss073e0251575.jpg",
+    "source": "https://images.nasa.gov/details/iss073e0251575",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Storm Light"
+    ],
+    "dateRecorded": "2025-06-20",
+    "year": "2025",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 30720
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2025-06-20"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss073e0251575/iss073e0251575~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-KSC-20210315-PH-JBS01_0001",
+    "title": "Creative Photography - Sunrise; Spider Webs",
+    "description": "Sunrise photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-ksc-20210315-ph-jbs01_0001.jpg",
+    "source": "https://images.nasa.gov/details/KSC-20210315-PH-JBS01_0001",
+    "author": "NASA/Ben Smegelsky",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunrise"
+    ],
+    "dateRecorded": "2021-03-15",
+    "year": "2021",
+    "region": "Earth",
+    "imported": {
+      "width": 426,
+      "height": 640,
+      "ratio": "213:320",
+      "format": "JPEG",
+      "bytes": 19000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2021-03-15"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/KSC-20210315-PH-JBS01_0001/KSC-20210315-PH-JBS01_0001~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-STS067-709-007",
+    "title": "STS-67 sunset and earth limb view",
+    "description": "Sunset photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-sts067-709-007.jpg",
+    "source": "https://images.nasa.gov/details/STS067-709-007",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunset"
+    ],
+    "dateRecorded": "1995-03-17",
+    "year": "1995",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 640,
+      "ratio": "1:1",
+      "format": "JPEG",
+      "bytes": 10000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "1995-03-17"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/STS067-709-007/STS067-709-007~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-cloudy-earth_16810027983_o",
+    "title": "Cloudy Earth",
+    "description": "Clouds photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-cloudy-earth_16810027983_o.jpg",
+    "source": "https://images.nasa.gov/details/cloudy-earth_16810027983_o",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Clouds"
+    ],
+    "dateRecorded": "2015-05-08",
+    "year": "2015",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 320,
+      "ratio": "2:1",
+      "format": "JPEG",
+      "bytes": 22000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2015-05-08"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/cloudy-earth_16810027983_o/cloudy-earth_16810027983_o~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss072e159172",
+    "title": "The aurora borealis blankets the Earth",
+    "description": "Aurora photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss072e159172.jpg",
+    "source": "https://images.nasa.gov/details/iss072e159172",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Aurora"
+    ],
+    "dateRecorded": "2024-10-30",
+    "year": "2024",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 15000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2024-10-30"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss072e159172/iss072e159172~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss073e0080280",
+    "title": "Lightning illuminates the clouds during a storm off the coast of North Carolina",
+    "description": "Clouds photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss073e0080280.jpg",
+    "source": "https://images.nasa.gov/details/iss073e0080280",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Clouds"
+    ],
+    "dateRecorded": "2025-05-15",
+    "year": "2025",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 15360
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2025-05-15"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss073e0080280/iss073e0080280~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss071e207178",
+    "title": "A Golden Atmospheric Glow Crowns Earth's Horizon",
+    "description": "Atmospheric Glow photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss071e207178.jpg",
+    "source": "https://images.nasa.gov/details/iss071e207178",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Atmospheric Glow"
+    ],
+    "dateRecorded": "2024-06-23",
+    "year": "2024",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 24000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2024-06-23"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss071e207178/iss071e207178~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss073e0257211",
+    "title": "The city lights of Southeast Asia and lightning storms streak below the International Space Station",
+    "description": "Storm Light photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss073e0257211.jpg",
+    "source": "https://images.nasa.gov/details/iss073e0257211",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Storm Light"
+    ],
+    "dateRecorded": "2025-06-17",
+    "year": "2025",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 21504
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2025-06-17"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss073e0257211/iss073e0257211~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-KSC-20200725-PH-JBS01_0002",
+    "title": "Creative Photography - VAB, Sunrise",
+    "description": "Sunrise photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-ksc-20200725-ph-jbs01_0002.jpg",
+    "source": "https://images.nasa.gov/details/KSC-20200725-PH-JBS01_0002",
+    "author": "NASA/Ben Smegelsky",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunrise"
+    ],
+    "dateRecorded": "2020-07-25",
+    "year": "2020",
+    "region": "Earth",
+    "imported": {
+      "width": 426,
+      "height": 640,
+      "ratio": "213:320",
+      "format": "JPEG",
+      "bytes": 26000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2020-07-25"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/KSC-20200725-PH-JBS01_0002/KSC-20200725-PH-JBS01_0002~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-s30-77-059",
+    "title": "STS-30 sunset with Venus near the center of the frame",
+    "description": "Sunset photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-s30-77-059.jpg",
+    "source": "https://images.nasa.gov/details/s30-77-059",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunset"
+    ],
+    "dateRecorded": "1989-05-08",
+    "year": "1989",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 640,
+      "ratio": "1:1",
+      "format": "JPEG",
+      "bytes": 11000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "1989-05-08"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/s30-77-059/s30-77-059~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-ast-27-2339",
+    "title": "Earth's limb and cloud silhouette in Southern Hemisphere",
+    "description": "Clouds photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-ast-27-2339.jpg",
+    "source": "https://images.nasa.gov/details/ast-27-2339",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Clouds"
+    ],
+    "dateRecorded": "1975-07-20",
+    "year": "1975",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 622,
+      "ratio": "320:311",
+      "format": "JPEG",
+      "bytes": 12000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "1975-07-20"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/ast-27-2339/ast-27-2339~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss040e111370",
+    "title": "Earth Observation - Aurora",
+    "description": "Aurora photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss040e111370.jpg",
+    "source": "https://images.nasa.gov/details/iss040e111370",
+    "author": "Reid Wiseman",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Aurora"
+    ],
+    "dateRecorded": "2014-08-27",
+    "year": "2014",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 425,
+      "ratio": "128:85",
+      "format": "JPEG",
+      "bytes": 11000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2014-08-27"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss040e111370/iss040e111370~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-GSFC_20171208_Archive_e000847",
+    "title": "Hole punch clouds over the Bahamas",
+    "description": "Clouds photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-gsfc_20171208_archive_e000847.jpg",
+    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000847",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Clouds"
+    ],
+    "dateRecorded": "2017-12-08",
+    "year": "2017",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 480,
+      "ratio": "4:3",
+      "format": "JPEG",
+      "bytes": 52000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2017-12-08"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000847/GSFC_20171208_Archive_e000847~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss074e0521637",
+    "title": "The Milky Way rises above Earth's atmospheric glow",
+    "description": "Atmospheric Glow photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss074e0521637.jpg",
+    "source": "https://images.nasa.gov/details/iss074e0521637",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Atmospheric Glow"
+    ],
+    "dateRecorded": "2026-04-13",
+    "year": "2026",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 25600
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2026-04-13"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss074e0521637/iss074e0521637~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss073e0816985",
+    "title": "Bright lightning storms illuminate the cloudy landscape of western Africa",
+    "description": "Storm Light photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss073e0816985.jpg",
+    "source": "https://images.nasa.gov/details/iss073e0816985",
+    "author": "Kimiya Yui",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Storm Light"
+    ],
+    "dateRecorded": "2025-09-27",
+    "year": "2025",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 20480
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2025-09-27"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss073e0816985/iss073e0816985~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-KSC-20190302-PH_JBS01_0014",
+    "title": "Creative Photography - Sunrise and Clouds",
+    "description": "Sunrise photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-ksc-20190302-ph_jbs01_0014.jpg",
+    "source": "https://images.nasa.gov/details/KSC-20190302-PH_JBS01_0014",
+    "author": "NASA/Ben Smegelsky",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunrise"
+    ],
+    "dateRecorded": "2019-03-02",
+    "year": "2019",
+    "region": "Earth",
+    "imported": {
+      "width": 426,
+      "height": 640,
+      "ratio": "213:320",
+      "format": "JPEG",
+      "bytes": 21000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2019-03-02"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/KSC-20190302-PH_JBS01_0014/KSC-20190302-PH_JBS01_0014~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss040e006510",
+    "title": "Cupola Sunsets",
+    "description": "Sunset photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss040e006510.jpg",
+    "source": "https://images.nasa.gov/details/iss040e006510",
+    "author": "Alex Gerst",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunset"
+    ],
+    "dateRecorded": "2014-06-01",
+    "year": "2014",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 424,
+      "ratio": "80:53",
+      "format": "JPEG",
+      "bytes": 31000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2014-06-01"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss040e006510/iss040e006510~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-as11-36-5299",
+    "title": "View of Earth showing clouds over water taken by Apollo 11 crewmembers",
+    "description": "Clouds photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-as11-36-5299.jpg",
+    "source": "https://images.nasa.gov/details/as11-36-5299",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Clouds"
+    ],
+    "dateRecorded": "1969-07-16",
+    "year": "1969",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 631,
+      "ratio": "640:631",
+      "format": "JPEG",
+      "bytes": 47000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "1969-07-16"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/as11-36-5299/as11-36-5299~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss072e023504",
+    "title": "An aurora folds through Earth's atmosphere",
+    "description": "Aurora photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss072e023504.jpg",
+    "source": "https://images.nasa.gov/details/iss072e023504",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Aurora"
+    ],
+    "dateRecorded": "2024-09-28",
+    "year": "2024",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 8800
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2024-09-28"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss072e023504/iss072e023504~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss072e011489",
+    "title": "The aurora australis blends with Earth's atmospheric glow",
+    "description": "Atmospheric Glow photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss072e011489.jpg",
+    "source": "https://images.nasa.gov/details/iss072e011489",
+    "author": "Matthew Dominick",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Atmospheric Glow"
+    ],
+    "dateRecorded": "2024-09-27",
+    "year": "2024",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 9100
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2024-09-27"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss072e011489/iss072e011489~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss073e0817052",
+    "title": "Warm, diffuse city lights and bright lightning storms illuminate the cloudy landscape",
+    "description": "Storm Light photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss073e0817052.jpg",
+    "source": "https://images.nasa.gov/details/iss073e0817052",
+    "author": "Kimiya Yui",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Storm Light"
+    ],
+    "dateRecorded": "2025-09-27",
+    "year": "2025",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 21504
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2025-09-27"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss073e0817052/iss073e0817052~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-GSFC_20171208_Archive_e001522",
+    "title": "Approaching Sunrise",
+    "description": "Sunrise photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-gsfc_20171208_archive_e001522.jpg",
+    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001522",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunrise"
+    ],
+    "dateRecorded": "2017-12-08",
+    "year": "2017",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 360,
+      "ratio": "16:9",
+      "format": "JPEG",
+      "bytes": 16000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2017-12-08"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001522/GSFC_20171208_Archive_e001522~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-KSC-20230223-PH-SPX01_0001",
+    "title": "SpaceX Crew-6 Sunset at LC-39A",
+    "description": "Sunset photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-ksc-20230223-ph-spx01_0001.jpg",
+    "source": "https://images.nasa.gov/details/KSC-20230223-PH-SPX01_0001",
+    "author": "SpaceX",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunset"
+    ],
+    "dateRecorded": "2023-02-23",
+    "year": "2023",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 29000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2023-02-23"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/KSC-20230223-PH-SPX01_0001/KSC-20230223-PH-SPX01_0001~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss073e0988954",
+    "title": "An orbital sunrise illuminates Earth's atmosphere and cloud tops",
+    "description": "Clouds photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss073e0988954.jpg",
+    "source": "https://images.nasa.gov/details/iss073e0988954",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Clouds"
+    ],
+    "dateRecorded": "2025-10-30",
+    "year": "2025",
+    "region": "Earth",
+    "imported": {
+      "width": 639,
+      "height": 359,
+      "ratio": "639:359",
+      "format": "JPEG",
+      "bytes": 11264
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2025-10-30"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss073e0988954/iss073e0988954~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss072e083078",
+    "title": "The aurora australis streams over the Earth",
+    "description": "Aurora photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss072e083078.jpg",
+    "source": "https://images.nasa.gov/details/iss072e083078",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Aurora"
+    ],
+    "dateRecorded": "2024-10-08",
+    "year": "2024",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 32000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2024-10-08"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss072e083078/iss072e083078~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss072e030161",
+    "title": "The aurora australis blends into Earth's atmospheric glow",
+    "description": "Atmospheric Glow photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss072e030161.jpg",
+    "source": "https://images.nasa.gov/details/iss072e030161",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Atmospheric Glow"
+    ],
+    "dateRecorded": "2024-10-07",
+    "year": "2024",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 12000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2024-10-07"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss072e030161/iss072e030161~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss073e0380959",
+    "title": "Lightning illuminates the cloud tops of Category 1 Hurricane Erick",
+    "description": "Storm Light photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss073e0380959.jpg",
+    "source": "https://images.nasa.gov/details/iss073e0380959",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Storm Light"
+    ],
+    "dateRecorded": "2025-06-18",
+    "year": "2025",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 13312
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2025-06-18"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss073e0380959/iss073e0380959~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-KSC-20200715-PH-JBS01_0012",
+    "title": "Creative Photography - Sunrise; SpaceX",
+    "description": "Sunrise photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-ksc-20200715-ph-jbs01_0012.jpg",
+    "source": "https://images.nasa.gov/details/KSC-20200715-PH-JBS01_0012",
+    "author": "NASA/Ben Smegelsky",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunrise"
+    ],
+    "dateRecorded": "2020-07-15",
+    "year": "2020",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 18000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2020-07-15"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/KSC-20200715-PH-JBS01_0012/KSC-20200715-PH-JBS01_0012~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss071e310017",
+    "title": "The Last Rays of an Orbital Sunset",
+    "description": "Sunset photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss071e310017.jpg",
+    "source": "https://images.nasa.gov/details/iss071e310017",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunset"
+    ],
+    "dateRecorded": "2024-07-06",
+    "year": "2024",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 10000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2024-07-06"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss071e310017/iss071e310017~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss072e278609",
+    "title": "The Large Magellanic Cloud above Earth's atmospheric glow",
+    "description": "Clouds photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss072e278609.jpg",
+    "source": "https://images.nasa.gov/details/iss072e278609",
+    "author": "Don Pettit",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Clouds"
+    ],
+    "dateRecorded": "2024-11-26",
+    "year": "2024",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 54272
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2024-11-26"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss072e278609/iss072e278609~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss071e006791",
+    "title": "Aurora Earth Limb Behind Soyuz",
+    "description": "Aurora photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss071e006791.jpg",
+    "source": "https://images.nasa.gov/details/iss071e006791",
+    "author": "Matthew Dominick",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Aurora"
+    ],
+    "dateRecorded": "2024-04-09",
+    "year": "2024",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 24000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2024-04-09"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss071e006791/iss071e006791~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-s39-610-037",
+    "title": "STS-39 Earth observation of Earth's limb at sunset shows atmospheric layers",
+    "description": "Atmospheric Glow photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-s39-610-037.jpg",
+    "source": "https://images.nasa.gov/details/s39-610-037",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Atmospheric Glow"
+    ],
+    "dateRecorded": "1991-05-06",
+    "year": "1991",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 600,
+      "ratio": "16:15",
+      "format": "JPEG",
+      "bytes": 11000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "1991-05-06"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/s39-610-037/s39-610-037~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss073e0300048",
+    "title": "Lightning strikes over the Southeast Asian city-state of Singapore",
+    "description": "Storm Light photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss073e0300048.jpg",
+    "source": "https://images.nasa.gov/details/iss073e0300048",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Storm Light"
+    ],
+    "dateRecorded": "2025-06-15",
+    "year": "2025",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 24576
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2025-06-15"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss073e0300048/iss073e0300048~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-KSC-20200715-PH-JBS01_0016",
+    "title": "Creative Photography - Sunrise; Beach Restoration",
+    "description": "Sunrise photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-ksc-20200715-ph-jbs01_0016.jpg",
+    "source": "https://images.nasa.gov/details/KSC-20200715-PH-JBS01_0016",
+    "author": "NASA/Ben Smegelsky",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunrise"
+    ],
+    "dateRecorded": "2020-07-15",
+    "year": "2020",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 31000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2020-07-15"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/KSC-20200715-PH-JBS01_0016/KSC-20200715-PH-JBS01_0016~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-KSC-20211027-PH-SPX03_0002",
+    "title": "SpaceX Crew-3 Sunset at LC 39A",
+    "description": "Sunset photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-ksc-20211027-ph-spx03_0002.jpg",
+    "source": "https://images.nasa.gov/details/KSC-20211027-PH-SPX03_0002",
+    "author": "SpaceX",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunset"
+    ],
+    "dateRecorded": "2021-10-27",
+    "year": "2021",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 368,
+      "ratio": "40:23",
+      "format": "JPEG",
+      "bytes": 32000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2021-10-27"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/KSC-20211027-PH-SPX03_0002/KSC-20211027-PH-SPX03_0002~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-ast-01-042",
+    "title": "Oblique view of cloud patterns over Pacific Ocean",
+    "description": "Clouds photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-ast-01-042.jpg",
+    "source": "https://images.nasa.gov/details/ast-01-042",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Clouds"
+    ],
+    "dateRecorded": "1975-07-16",
+    "year": "1975",
+    "region": "Earth",
+    "imported": {
+      "width": 634,
+      "height": 640,
+      "ratio": "317:320",
+      "format": "JPEG",
+      "bytes": 87000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "1975-07-16"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/ast-01-042/ast-01-042~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss072e032577",
+    "title": "Auroras move through Earth's atmosphere",
+    "description": "Aurora photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss072e032577.jpg",
+    "source": "https://images.nasa.gov/details/iss072e032577",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Aurora"
+    ],
+    "dateRecorded": "2024-10-07",
+    "year": "2024",
+    "region": "Earth",
+    "imported": {
+      "width": 426,
+      "height": 640,
+      "ratio": "213:320",
+      "format": "JPEG",
+      "bytes": 19000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2024-10-07"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss072e032577/iss072e032577~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss073e0036151",
+    "title": "A wispy aurora intersects with Earth's atmospheric glow",
+    "description": "Atmospheric Glow photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss073e0036151.jpg",
+    "source": "https://images.nasa.gov/details/iss073e0036151",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Atmospheric Glow"
+    ],
+    "dateRecorded": "2025-04-20",
+    "year": "2025",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 9830
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2025-04-20"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss073e0036151/iss073e0036151~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-KSC-20170219-PH_JBS01_0007",
+    "title": "Sunrise at Kennedy Space Center",
+    "description": "Sunrise photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-ksc-20170219-ph_jbs01_0007.jpg",
+    "source": "https://images.nasa.gov/details/KSC-20170219-PH_JBS01_0007",
+    "author": "NASA/Ben Smegelsky",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunrise"
+    ],
+    "dateRecorded": "2017-02-19",
+    "year": "2017",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 16000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2017-02-19"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/KSC-20170219-PH_JBS01_0007/KSC-20170219-PH_JBS01_0007~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-201410250013HQ",
+    "title": "Orb3 Antares at Sunset",
+    "description": "Sunset photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-201410250013hq.jpg",
+    "source": "https://images.nasa.gov/details/201410250013HQ",
+    "author": "NASA/Joel Kowsky",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunset"
+    ],
+    "dateRecorded": "2014-10-25",
+    "year": "2014",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 303,
+      "ratio": "640:303",
+      "format": "JPEG",
+      "bytes": 16000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2014-10-25"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/201410250013HQ/201410250013HQ~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-s05-14-514",
+    "title": "Earth Observation of sun-glinted ocean and clouds",
+    "description": "Clouds photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-s05-14-514.jpg",
+    "source": "https://images.nasa.gov/details/s05-14-514",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Clouds"
+    ],
+    "dateRecorded": "1982-11-16",
+    "year": "1982",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 413,
+      "ratio": "640:413",
+      "format": "JPEG",
+      "bytes": 26000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "1982-11-16"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/s05-14-514/s05-14-514~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-S39-342-026",
+    "title": "Aurora Australis, Spiked and Sinuous Red and Green Airglow",
+    "description": "Aurora photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-s39-342-026.jpg",
+    "source": "https://images.nasa.gov/details/S39-342-026",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Aurora"
+    ],
+    "dateRecorded": "1991-05-06",
+    "year": "1991",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 421,
+      "ratio": "640:421",
+      "format": "JPEG",
+      "bytes": 34000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "1991-05-06"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/S39-342-026/S39-342-026~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-s114e7558",
+    "title": "Airglow of Earth's atmosphere as seen by the STS-114 crew",
+    "description": "Atmospheric Glow photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-s114e7558.jpg",
+    "source": "https://images.nasa.gov/details/s114e7558",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Atmospheric Glow"
+    ],
+    "dateRecorded": "2005-08-06",
+    "year": "2005",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 423,
+      "ratio": "640:423",
+      "format": "JPEG",
+      "bytes": 11000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2005-08-06"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/s114e7558/s114e7558~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss071e439624",
+    "title": "An orbital sunrise colorfully illuminates the Earth's atmosphere",
+    "description": "Sunrise photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss071e439624.jpg",
+    "source": "https://images.nasa.gov/details/iss071e439624",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunrise"
+    ],
+    "dateRecorded": "2024-08-06",
+    "year": "2024",
+    "region": "Earth",
+    "imported": {
+      "width": 639,
+      "height": 359,
+      "ratio": "639:359",
+      "format": "JPEG",
+      "bytes": 10000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2024-08-06"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss071e439624/iss071e439624~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss073e0384035",
+    "title": "The sunset casts long, cloudy shadows over Japan",
+    "description": "Sunset photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss073e0384035.jpg",
+    "source": "https://images.nasa.gov/details/iss073e0384035",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunset"
+    ],
+    "dateRecorded": "2025-07-12",
+    "year": "2025",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 33792
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2025-07-12"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss073e0384035/iss073e0384035~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-GSFC_20171208_Archive_e001403",
+    "title": "Swirl of Clouds over the Pacific",
+    "description": "Clouds photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-gsfc_20171208_archive_e001403.jpg",
+    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001403",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Clouds"
+    ],
+    "dateRecorded": "2017-12-08",
+    "year": "2017",
+    "region": "Earth",
+    "imported": {
+      "width": 512,
+      "height": 640,
+      "ratio": "4:5",
+      "format": "JPEG",
+      "bytes": 104000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2017-12-08"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001403/GSFC_20171208_Archive_e001403~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss071e564695",
+    "title": "Stars glitter above aurora in Earth's atmosphere",
+    "description": "Aurora photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss071e564695.jpg",
+    "source": "https://images.nasa.gov/details/iss071e564695",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Aurora"
+    ],
+    "dateRecorded": "2024-08-11",
+    "year": "2024",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 21000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2024-08-11"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss071e564695/iss071e564695~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss074e0324639",
+    "title": "An aurora streams above Earth’s atmospheric glow",
+    "description": "Atmospheric Glow photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss074e0324639.jpg",
+    "source": "https://images.nasa.gov/details/iss074e0324639",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Atmospheric Glow"
+    ],
+    "dateRecorded": "2026-02-22",
+    "year": "2026",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 34816
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2026-02-22"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss074e0324639/iss074e0324639~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-KSC-20201013-PH-JBS02_0017",
+    "title": "Creative Photography - Sunrise at Cape Canaveral Lighthouse",
+    "description": "Sunrise photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-ksc-20201013-ph-jbs02_0017.jpg",
+    "source": "https://images.nasa.gov/details/KSC-20201013-PH-JBS02_0017",
+    "author": "NASA/Ben Smeglesky",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunrise"
+    ],
+    "dateRecorded": "2020-10-13",
+    "year": "2020",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 46000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2020-10-13"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/KSC-20201013-PH-JBS02_0017/KSC-20201013-PH-JBS02_0017~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss074e0089785",
+    "title": "The International Space Station orbits into a sunset above China",
+    "description": "Sunset photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss074e0089785.jpg",
+    "source": "https://images.nasa.gov/details/iss074e0089785",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunset"
+    ],
+    "dateRecorded": "2026-01-15",
+    "year": "2026",
+    "region": "Earth",
+    "imported": {
+      "width": 639,
+      "height": 359,
+      "ratio": "639:359",
+      "format": "JPEG",
+      "bytes": 32768
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2026-01-15"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss074e0089785/iss074e0089785~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-sl3-121-2371",
+    "title": "Pattern of downstream eddies in stratocumulus clouds over Pacific Ocean",
+    "description": "Clouds photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-sl3-121-2371.jpg",
+    "source": "https://images.nasa.gov/details/sl3-121-2371",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Clouds"
+    ],
+    "dateRecorded": "1973-08-01",
+    "year": "1973",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 638,
+      "ratio": "320:319",
+      "format": "JPEG",
+      "bytes": 57000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "1973-08-01"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/sl3-121-2371/sl3-121-2371~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss072e032946",
+    "title": "A wispy aurora australis streams over the Earth",
+    "description": "Aurora photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss072e032946.jpg",
+    "source": "https://images.nasa.gov/details/iss072e032946",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Aurora"
+    ],
+    "dateRecorded": "2024-10-08",
+    "year": "2024",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 8400
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2024-10-08"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss072e032946/iss072e032946~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss073e0035898",
+    "title": "An atmospheric glow crowns Earth's horizon as an aurora streams",
+    "description": "Atmospheric Glow photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss073e0035898.jpg",
+    "source": "https://images.nasa.gov/details/iss073e0035898",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Atmospheric Glow"
+    ],
+    "dateRecorded": "2025-04-20",
+    "year": "2025",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 10240
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2025-04-20"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss073e0035898/iss073e0035898~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-41d-32-0014",
+    "title": "Sunrise over the Philippine Sea",
+    "description": "Sunrise photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-41d-32-0014.jpg",
+    "source": "https://images.nasa.gov/details/41d-32-0014",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunrise"
+    ],
+    "dateRecorded": "1984-08-30",
+    "year": "1984",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 640,
+      "ratio": "1:1",
+      "format": "JPEG",
+      "bytes": 13000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "1984-08-30"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/41d-32-0014/41d-32-0014~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-s62-06040",
+    "title": "Orbital sunset photographed by Astronaut John Glenn during MA-6 flight",
+    "description": "Sunset photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-s62-06040.jpg",
+    "source": "https://images.nasa.gov/details/s62-06040",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunset"
+    ],
+    "dateRecorded": "1962-02-20",
+    "year": "1962",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 460,
+      "ratio": "32:23",
+      "format": "JPEG",
+      "bytes": 9600
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "1962-02-20"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/s62-06040/s62-06040~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-GSFC_20171208_Archive_e001627",
+    "title": "Marine Layer Clouds off the California Coast",
+    "description": "Clouds photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-gsfc_20171208_archive_e001627.jpg",
+    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001627",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Clouds"
+    ],
+    "dateRecorded": "2017-12-08",
+    "year": "2017",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 571,
+      "ratio": "640:571",
+      "format": "JPEG",
+      "bytes": 44000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2017-12-08"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001627/GSFC_20171208_Archive_e001627~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-S39-25-006",
+    "title": "Aurora Australis, Spiked, Sinuous Green Airglow",
+    "description": "Aurora photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-s39-25-006.jpg",
+    "source": "https://images.nasa.gov/details/S39-25-006",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Aurora"
+    ],
+    "dateRecorded": "1991-05-06",
+    "year": "1991",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 420,
+      "ratio": "32:21",
+      "format": "JPEG",
+      "bytes": 35000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "1991-05-06"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/S39-25-006/S39-25-006~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss074e0222272",
+    "title": "The sun begins setting above Earth's atmospheric glow",
+    "description": "Atmospheric Glow photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss074e0222272.jpg",
+    "source": "https://images.nasa.gov/details/iss074e0222272",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Atmospheric Glow"
+    ],
+    "dateRecorded": "2026-01-06",
+    "year": "2026",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 27648
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2026-01-06"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss074e0222272/iss074e0222272~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss074e0089802",
+    "title": "The first rays of an orbital sunrise illuminate Earth’s atmosphere",
+    "description": "Sunrise photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss074e0089802.jpg",
+    "source": "https://images.nasa.gov/details/iss074e0089802",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunrise"
+    ],
+    "dateRecorded": "2026-01-16",
+    "year": "2026",
+    "region": "Earth",
+    "imported": {
+      "width": 639,
+      "height": 359,
+      "ratio": "639:359",
+      "format": "JPEG",
+      "bytes": 6553
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2026-01-16"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss074e0089802/iss074e0089802~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss073e0690720",
+    "title": "The last rays of an orbital sunset outline Earth's horizon",
+    "description": "Sunset photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss073e0690720.jpg",
+    "source": "https://images.nasa.gov/details/iss073e0690720",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunset"
+    ],
+    "dateRecorded": "2025-08-12",
+    "year": "2025",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 20480
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2025-08-12"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss073e0690720/iss073e0690720~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss074e0556690",
+    "title": "The last rays of an orbital sunset illuminate Earth's atmosphere and the cloud tops",
+    "description": "Clouds photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss074e0556690.jpg",
+    "source": "https://images.nasa.gov/details/iss074e0556690",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Clouds"
+    ],
+    "dateRecorded": "2026-05-05",
+    "year": "2026",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 15360
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2026-05-05"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss074e0556690/iss074e0556690~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-S39-23-036",
+    "title": "Aurora Australis, Red Crown",
+    "description": "Aurora photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-s39-23-036.jpg",
+    "source": "https://images.nasa.gov/details/S39-23-036",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Aurora"
+    ],
+    "dateRecorded": "1991-05-06",
+    "year": "1991",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 422,
+      "ratio": "320:211",
+      "format": "JPEG",
+      "bytes": 27000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "1991-05-06"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/S39-23-036/S39-23-036~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss072e921628",
+    "title": "Star trails and an atmospheric glow blanket Earth's horizon",
+    "description": "Atmospheric Glow photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss072e921628.jpg",
+    "source": "https://images.nasa.gov/details/iss072e921628",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Atmospheric Glow"
+    ],
+    "dateRecorded": "2025-03-30",
+    "year": "2025",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 33792
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2025-03-30"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss072e921628/iss072e921628~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss040e006303",
+    "title": "Sunrise",
+    "description": "Sunrise photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss040e006303.jpg",
+    "source": "https://images.nasa.gov/details/iss040e006303",
+    "author": "Alex Gerst",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunrise"
+    ],
+    "dateRecorded": "2014-05-31",
+    "year": "2014",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 425,
+      "ratio": "128:85",
+      "format": "JPEG",
+      "bytes": 7400
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2014-05-31"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss040e006303/iss040e006303~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss074e0046371",
+    "title": "An orbital sunset silhouettes the cloud tops above the Pacific Ocean",
+    "description": "Sunset photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss074e0046371.jpg",
+    "source": "https://images.nasa.gov/details/iss074e0046371",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunset"
+    ],
+    "dateRecorded": "2026-01-03",
+    "year": "2026",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 14336
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2026-01-03"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss074e0046371/iss074e0046371~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-sl4-137-3566",
+    "title": "Clouds near New Zealand photographed from Skylab space station",
+    "description": "Clouds photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-sl4-137-3566.jpg",
+    "source": "https://images.nasa.gov/details/sl4-137-3566",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Clouds"
+    ],
+    "dateRecorded": "1973-12-12",
+    "year": "1973",
+    "region": "Earth",
+    "imported": {
+      "width": 634,
+      "height": 640,
+      "ratio": "317:320",
+      "format": "JPEG",
+      "bytes": 29000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "1973-12-12"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/sl4-137-3566/sl4-137-3566~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-S39-23-020",
+    "title": "Aurora Australis, Sinuous Loop",
+    "description": "Aurora photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-s39-23-020.jpg",
+    "source": "https://images.nasa.gov/details/S39-23-020",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Aurora"
+    ],
+    "dateRecorded": "1991-05-06",
+    "year": "1991",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 420,
+      "ratio": "32:21",
+      "format": "JPEG",
+      "bytes": 36000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "1991-05-06"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/S39-23-020/S39-23-020~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss073e0608751",
+    "title": "The aurora australis streams above the Earth and into the atmospheric glow",
+    "description": "Atmospheric Glow photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss073e0608751.jpg",
+    "source": "https://images.nasa.gov/details/iss073e0608751",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Atmospheric Glow"
+    ],
+    "dateRecorded": "2025-06-13",
+    "year": "2025",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 29696
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2025-06-13"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss073e0608751/iss073e0608751~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-s77e5073",
+    "title": "Sunrise seen from STS-77",
+    "description": "Sunrise photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-s77e5073.jpg",
+    "source": "https://images.nasa.gov/details/s77e5073",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunrise"
+    ],
+    "dateRecorded": "1996-05-22",
+    "year": "1996",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 12000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "1996-05-22"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/s77e5073/s77e5073~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss073e0741038",
+    "title": "The International Space Station's U.S. segment gleams during an orbital sunset",
+    "description": "Sunset photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss073e0741038.jpg",
+    "source": "https://images.nasa.gov/details/iss073e0741038",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunset"
+    ],
+    "dateRecorded": "2025-08-30",
+    "year": "2025",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 44032
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2025-08-30"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss073e0741038/iss073e0741038~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss073e0818308",
+    "title": "Clouds stretch into a soft blur and a bright airglow blankets Earth’s horizon",
+    "description": "Clouds photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss073e0818308.jpg",
+    "source": "https://images.nasa.gov/details/iss073e0818308",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Clouds"
+    ],
+    "dateRecorded": "2025-09-29",
+    "year": "2025",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 37888
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2025-09-29"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss073e0818308/iss073e0818308~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-STS047-20-015",
+    "title": "STS-47 view of the Aurora Australis",
+    "description": "Aurora photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-sts047-20-015.jpg",
+    "source": "https://images.nasa.gov/details/STS047-20-015",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Aurora"
+    ],
+    "dateRecorded": "1992-09-20",
+    "year": "1992",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 414,
+      "ratio": "320:207",
+      "format": "JPEG",
+      "bytes": 32000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "1992-09-20"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/STS047-20-015/STS047-20-015~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss072e147691",
+    "title": "Streaks of city lights, star trails, an aurora, and Earth's atmospheric glow",
+    "description": "Atmospheric Glow photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss072e147691.jpg",
+    "source": "https://images.nasa.gov/details/iss072e147691",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Atmospheric Glow"
+    ],
+    "dateRecorded": "2024-11-09",
+    "year": "2024",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 12000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2024-11-09"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss072e147691/iss072e147691~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-s43-22-011",
+    "title": "STS-43 Earth observation of a colorful sunrise",
+    "description": "Sunrise photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-s43-22-011.jpg",
+    "source": "https://images.nasa.gov/details/s43-22-011",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunrise"
+    ],
+    "dateRecorded": "1991-08-11",
+    "year": "1991",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 418,
+      "ratio": "320:209",
+      "format": "JPEG",
+      "bytes": 16000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "1991-08-11"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/s43-22-011/s43-22-011~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss073e0982783",
+    "title": "A red-yellow airglow blankets Earth as the last rays of an orbital sunset illuminate the atmosphere",
+    "description": "Sunset photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss073e0982783.jpg",
+    "source": "https://images.nasa.gov/details/iss073e0982783",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunset"
+    ],
+    "dateRecorded": "2025-10-26",
+    "year": "2025",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 24576
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2025-10-26"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss073e0982783/iss073e0982783~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss074e0722845",
+    "title": "A sunset below Earth’s horizon silhouettes the clouds and illuminates the atmosphere",
+    "description": "Clouds photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss074e0722845.jpg",
+    "source": "https://images.nasa.gov/details/iss074e0722845",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Clouds"
+    ],
+    "dateRecorded": "2026-06-16",
+    "year": "2026",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 12288
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2026-06-16"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss074e0722845/iss074e0722845~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-sl3-130-3130",
+    "title": "View of the southern aurora, luminous bands or streamers of light",
+    "description": "Aurora photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-sl3-130-3130.jpg",
+    "source": "https://images.nasa.gov/details/sl3-130-3130",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Aurora"
+    ],
+    "dateRecorded": "1973-08-01",
+    "year": "1973",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 431,
+      "ratio": "640:431",
+      "format": "JPEG",
+      "bytes": 13000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "1973-08-01"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/sl3-130-3130/sl3-130-3130~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss073e0516005",
+    "title": "The Milky Way appears above Earth's bright atmospheric glow",
+    "description": "Atmospheric Glow photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss073e0516005.jpg",
+    "source": "https://images.nasa.gov/details/iss073e0516005",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Atmospheric Glow"
+    ],
+    "dateRecorded": "2025-08-23",
+    "year": "2025",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 41984
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2025-08-23"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss073e0516005/iss073e0516005~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-s09-11-675",
+    "title": "Earth limb at sunrise",
+    "description": "Sunrise photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-s09-11-675.jpg",
+    "source": "https://images.nasa.gov/details/s09-11-675",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunrise"
+    ],
+    "dateRecorded": "1983-11-28",
+    "year": "1983",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 418,
+      "ratio": "320:209",
+      "format": "JPEG",
+      "bytes": 16000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "1983-11-28"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/s09-11-675/s09-11-675~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-KSC-20250311-PH-SPX02_0001",
+    "title": "CCP SpaceX Crew-10 Sunset Pad Shot",
+    "description": "Sunset photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-ksc-20250311-ph-spx02_0001.jpg",
+    "source": "https://images.nasa.gov/details/KSC-20250311-PH-SPX02_0001",
+    "author": "Space X",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunset"
+    ],
+    "dateRecorded": "2025-03-11",
+    "year": "2025",
+    "region": "Earth",
+    "imported": {
+      "width": 426,
+      "height": 640,
+      "ratio": "213:320",
+      "format": "JPEG",
+      "bytes": 49152
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2025-03-11"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/KSC-20250311-PH-SPX02_0001/KSC-20250311-PH-SPX02_0001~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-GSFC_20171208_Archive_e001508",
+    "title": "Glory over clouds off West Africa",
+    "description": "Clouds photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-gsfc_20171208_archive_e001508.jpg",
+    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001508",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Clouds"
+    ],
+    "dateRecorded": "2017-12-08",
+    "year": "2017",
+    "region": "Earth",
+    "imported": {
+      "width": 494,
+      "height": 640,
+      "ratio": "247:320",
+      "format": "JPEG",
+      "bytes": 53000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2017-12-08"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001508/GSFC_20171208_Archive_e001508~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-sts062-58-025",
+    "title": "Aurora Australis as seen from STS-62",
+    "description": "Aurora photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-sts062-58-025.jpg",
+    "source": "https://images.nasa.gov/details/sts062-58-025",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Aurora"
+    ],
+    "dateRecorded": "1994-03-05",
+    "year": "1994",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 422,
+      "ratio": "320:211",
+      "format": "JPEG",
+      "bytes": 15000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "1994-03-05"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/sts062-58-025/sts062-58-025~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss072e454972",
+    "title": "The station's Roscosmos segment, star trails, and Earth's atmospheric glow",
+    "description": "Atmospheric Glow photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss072e454972.jpg",
+    "source": "https://images.nasa.gov/details/iss072e454972",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Atmospheric Glow"
+    ],
+    "dateRecorded": "2025-01-09",
+    "year": "2025",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 44000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2025-01-09"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss072e454972/iss072e454972~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss071e000922",
+    "title": "Orbital Sunrise",
+    "description": "Sunrise photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss071e000922.jpg",
+    "source": "https://images.nasa.gov/details/iss071e000922",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunrise"
+    ],
+    "dateRecorded": "2024-04-06",
+    "year": "2024",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 6900
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2024-04-06"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss071e000922/iss071e000922~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-KSC-20250311-PH-SPX02_0003",
+    "title": "CCP SpaceX Crew-10 Sunset Pad Shots,",
+    "description": "Sunset photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-ksc-20250311-ph-spx02_0003.jpg",
+    "source": "https://images.nasa.gov/details/KSC-20250311-PH-SPX02_0003",
+    "author": "Space X",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Sunset"
+    ],
+    "dateRecorded": "2025-03-11",
+    "year": "2025",
+    "region": "Earth",
+    "imported": {
+      "width": 426,
+      "height": 640,
+      "ratio": "213:320",
+      "format": "JPEG",
+      "bytes": 33792
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2025-03-11"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/KSC-20250311-PH-SPX02_0003/KSC-20250311-PH-SPX02_0003~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-GSFC_20171208_Archive_e000747",
+    "title": "Cloud-Free View of Iceland",
+    "description": "Clouds photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-gsfc_20171208_archive_e000747.jpg",
+    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000747",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Clouds"
+    ],
+    "dateRecorded": "2017-12-08",
+    "year": "2017",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 480,
+      "ratio": "4:3",
+      "format": "JPEG",
+      "bytes": 63000
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2017-12-08"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000747/GSFC_20171208_Archive_e000747~thumb.jpg"
+  },
+  {
+    "id": "nasa-sky-iss073e0293986",
+    "title": "An aurora streams across Earth's horizon",
+    "description": "Aurora photograph from the NASA Image and Video Library.",
+    "src": "archive/sky/nasa-sky-iss073e0293986.jpg",
+    "source": "https://images.nasa.gov/details/iss073e0293986",
+    "author": "NASA",
+    "categoryEn": "Sky",
+    "tagsEn": [
+      "Sky",
+      "Aurora"
+    ],
+    "dateRecorded": "2025-06-13",
+    "year": "2025",
+    "region": "Earth",
+    "imported": {
+      "width": 640,
+      "height": 426,
+      "ratio": "320:213",
+      "format": "JPEG",
+      "bytes": 31744
+    },
+    "archiveCollection": "sky-reference",
+    "provenance": {
+      "provider": "NASA Image and Video Library",
+      "origin": "2025-06-13"
+    },
+    "remoteSource": "https://images-assets.nasa.gov/image/iss073e0293986/iss073e0293986~thumb.jpg"
+  }
+]

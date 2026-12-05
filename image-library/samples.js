@@ -1,0 +1,1 @@
+window.visualSamples = [{"src":"image-library/color/lake.jpg","title":"湖畔"},{"src":"image-library/color/forest.jpg","title":"林间光线"},{"src":"image-library/color/mountain.jpg","title":"山峰"},{"src":"image-library/color/field.jpg","title":"旷野"},{"src":"image-library/color/night.jpg","title":"夜空"},{"src":"image-library/color/trees.jpg","title":"树林"}];

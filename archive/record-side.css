@@ -1,0 +1,16 @@
+body:has(#photo-viewer[open]) { overflow: hidden; }
+#photo-viewer { width: min(1280px, 94vw); max-height: 94dvh; padding: 0; }
+#photo-viewer .detail-bar { position: sticky; top: 0; z-index: 4; background: #191919; }
+#photo-viewer .detail-body { display: grid; grid-template-columns: minmax(0, 1.9fr) minmax(290px, 1fr); }
+#photo-viewer .image-column { position: sticky; top: 54px; align-self: start; }
+#photo-viewer .detail-image { height: min(65dvh, 800px); aspect-ratio: auto; }
+#photo-viewer #full[hidden] { display: none; }
+#photo-viewer #no-image { position: absolute; inset: 45% 16px auto; text-align: center; margin: 0; }
+#photo-viewer .image-controls { min-height: 43px; padding: 6px 16px; flex-wrap: nowrap; }
+#photo-viewer .minimal-section { padding-block: 13px; }
+#photo-viewer .minimal-section:first-child { padding-top: 0; }
+@media (max-width: 720px) {
+  #photo-viewer .detail-body { grid-template-columns: minmax(0, 1fr); }
+  #photo-viewer .image-column { position: static; }
+  #photo-viewer .detail-image { height: 42dvh; }
+}

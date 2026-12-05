@@ -1,0 +1,105 @@
+[
+  {
+    "slug": "visual-mutation",
+    "type": "initiative",
+    "name": "Visual Mutation",
+    "words": [
+      "Blur",
+      "Fading",
+      "Grain",
+      "Noise",
+      "Defocus",
+      "Pixelation",
+      "Colour shift",
+      "Exposure",
+      "Compression",
+      "Afterimages",
+      "Contrast",
+      "Resolution change",
+      "Opacity",
+      "Sharpening"
+    ]
+  },
+  {
+    "slug": "spatial-reconfiguration",
+    "type": "research",
+    "name": "Spatial Reconfiguration",
+    "words": [
+      "Cropping",
+      "Occlusion",
+      "Negative space",
+      "Background replacement",
+      "Local enlargement",
+      "Mirroring",
+      "Movement",
+      "Collage",
+      "Layering",
+      "Rotation"
+    ]
+  },
+  {
+    "slug": "temporal-traces",
+    "type": "artifact",
+    "name": "Temporal Traces",
+    "words": [
+      "Ageing",
+      "Wear",
+      "Retro aesthetics",
+      "Forgetting",
+      "Remnants",
+      "Repetition",
+      "Disappearance",
+      "Freezing",
+      "Reappearance"
+    ]
+  },
+  {
+    "slug": "emotional-intervention",
+    "type": "path",
+    "name": "Emotional Intervention",
+    "words": [
+      "Loneliness",
+      "Oppression",
+      "Warmth",
+      "Alienation",
+      "Nostalgia",
+      "Absurdity",
+      "Anxiety",
+      "Calm",
+      "Hope"
+    ]
+  },
+  {
+    "slug": "information-editing",
+    "type": "editing",
+    "name": "Information Addition & Removal",
+    "words": [
+      "Annotation",
+      "Handwriting",
+      "Titles",
+      "Watermarks",
+      "Deletion",
+      "Covering",
+      "Concealment",
+      "Symbols",
+      "Supplementation",
+      "Anonymisation",
+      "Annotation Removal"
+    ]
+  },
+  {
+    "slug": "context-migration",
+    "type": "context",
+    "name": "Context Migration",
+    "words": [
+      "Personalisation",
+      "Public sharing",
+      "Archiving",
+      "Commercialisation",
+      "Virtualisation",
+      "News framing",
+      "Commemoration",
+      "Everyday integration"
+    ]
+  }
+]

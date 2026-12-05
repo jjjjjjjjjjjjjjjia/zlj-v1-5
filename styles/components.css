@@ -1,0 +1,43 @@
+:where(body) {font: 400 var(--body-size)/1.5 var(--ui); color: var(--text);}
+:where(button, input, select, textarea, summary) {font-family: inherit;}
+:where(dialog, aside, .version-info, .main-content, #tools) {
+  scrollbar-width: thin;
+  scrollbar-color: #666 transparent;
+}
+.home .entry, .record-actions a, .settings-link, #record-share, #close,
+    .share-editor button, #timeline button:not(.tree button), #timeline select,
+    .share-editor input:not([type=range]), .share-editor select {
+  box-sizing: border-box;
+  border: 1px solid var(--control-border);
+  border-radius: var(--corner);
+  background-color: var(--surface);
+  color: var(--text);
+  font: 500 13px/1.4 var(--ui);
+  padding: 6px var(--space-3);
+  transition: background-color var(--transition), border-color var(--transition);
+}
+:where(.record-actions, .share-editor, #timeline) button:enabled:hover,
+:is(.home .entry, .record-actions a):hover {background-color: var(--surface-raised); border-color: var(--secondary);}
+:where(button, a, summary):active {border-color: var(--text);}
+:where(button:disabled, select:disabled) {opacity: .48; cursor: default;}
+body :is(a,button,input,select,summary,textarea,[tabindex]):focus-visible {
+  outline: 2px solid var(--focus); outline-offset: 2px;
+}
+input[type=range]:not(.wipe-control) {
+  appearance: none; background: transparent; accent-color: var(--text); cursor: pointer;
+}
+input[type=range]:not(.wipe-control)::-webkit-slider-runnable-track {
+  height: 3px; background: var(--control-border); border-radius: 2px;
+}
+input[type=range]:not(.wipe-control)::-webkit-slider-thumb {
+  appearance: none; width: 12px; height: 12px; margin-top: -4.5px;
+  border-radius: 50%; background: var(--text);
+}
+input[type=range]:not(.wipe-control)::-moz-range-track {height: 3px; background: var(--control-border);}
+input[type=range]:not(.wipe-control)::-moz-range-thumb {
+  width: 12px; height: 12px; border: 0; border-radius: 50%; background: var(--text);
+}
+:where(output, time, .count, .tile-meta) {font-variant-numeric: tabular-nums;}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {animation-duration: .01ms !important; animation-delay: 0s !important; transition-duration: .01ms !important; scroll-behavior: auto !important;}
+}

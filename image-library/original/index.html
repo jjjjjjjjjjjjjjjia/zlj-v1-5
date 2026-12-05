@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>Creative Reference Library</title>
+  <link rel="stylesheet" href="library.css">
+  <script src="library.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-brand">
+      <h1>Creative<br>Reference Library</h1>
+      <a class="home-link" href="../../index.html" lang="en">← Back to Home</a>
+    </div>
+  </header>
+  <main class="wheel" aria-label="Image wheel" tabindex="0">
+    <div class="cards"></div>
+  </main>
+  <footer class="controls">
+    <div class="wheel-tools">
+      <p class="counter" aria-hidden="true">01</p>
+      <button class="gallery-toggle" type="button" aria-label="Open Library" title="Open Library"><span aria-hidden="true"></span></button>
+    </div>
+    <div class="wheel-actions">
+      <button class="link-settings" type="button" aria-haspopup="dialog">Settings</button>
+      <button class="add-photos" type="button" aria-label="Add photos" title="Add photos"></button>
+    </div>
+    <input class="photo-input" type="file" accept="image/*" multiple hidden>
+    <p class="upload-message" hidden></p>
+    <p class="visually-hidden" role="status"></p>
+  </footer>
+  <dialog class="settings" lang="en" aria-labelledby="settings-heading">
+    <div class="settings-header"><h2 id="settings-heading">Add Web Link</h2><button class="settings-close" type="button" aria-label="Close">×</button></div>
+    <form class="settings-search" action="https://www.bing.com/search" method="get" target="_blank" rel="noopener noreferrer">
+      <label>Search the Web<input name="q" type="search" required placeholder="Subject or keyword"></label>
+      <button type="submit">Search ↗</button>
+    </form>
+    <form class="settings-link">
+      <p>Copy the link to the result you want to save.</p>
+      <label>Webpage or image URL<input name="url" type="url" required placeholder="https://…" maxlength="2048"></label>
+      <label>Card title<input name="title" maxlength="160" placeholder="Optional"></label>
+      <button type="submit">Add to Frame</button>
+      <p class="settings-message" role="status"></p>
+    </form>
+  </dialog>
+  <dialog class="gallery" lang="en" aria-labelledby="gallery-heading">
+    <header class="gallery-header">
+      <button class="gallery-back" type="button" aria-label="Back to the Carousel">‹</button>
+      <h2 id="gallery-heading">Library</h2>
+      <span class="gallery-count"></span>
+    </header>
+    <div class="gallery-body">
+      <p class="gallery-empty" hidden>Imported photos will appear here.</p>
+      <div class="gallery-grid"></div>
+    </div>
+  </dialog>
+  <dialog class="photo-detail" lang="en" aria-labelledby="detail-heading">
+    <div class="detail-layout">
+      <figure class="detail-preview">
+        <div class="book-running-head" aria-hidden="true"><span>PHOTOGRAPH FILE</span><span>PLATE I</span></div>
+        <div class="photo-mount"><img alt=""><iframe class="link-preview" title="Web Preview" sandbox="allow-scripts" referrerpolicy="no-referrer" hidden></iframe></div>
+        <figcaption class="book-folio" aria-hidden="true"><span>01</span><span>PHOTOGRAPH</span></figcaption>
+      </figure>
+      <form class="detail-info">
+        <div class="book-running-head" aria-hidden="true"><span>ARCHIVE NOTES</span><span>RECORD II</span></div>
+        <div class="detail-letter">
+          <header class="detail-header">
+            <h2 id="detail-heading">Photo Record</h2>
+            <button class="detail-close" type="button" aria-label="Close">×</button>
+          </header>
+          <label class="detail-name">Name<input name="title" required maxlength="160"></label>
+          <dl class="detail-facts"><div><dt>Pixel Dimensions</dt><dd class="detail-dimensions"></dd></div></dl>
+          <label>Source<input name="source" maxlength="500" placeholder="Link, creator or source"></label>
+          <div class="detail-link-tools" hidden>
+            <button class="link-preview-toggle" type="button" aria-expanded="false">Preview in Frame</button>
+            <a class="detail-open-link" target="_blank" rel="noopener noreferrer">Open Original Page ↗</a>
+          </div>
+          <label>Description<textarea name="description" rows="4" maxlength="4000" placeholder="Write about this photo"></textarea></label>
+          <footer class="detail-actions">
+            <p class="detail-message" role="status"></p>
+            <div class="detail-buttons">
+              <button class="detail-delete" type="button">Delete</button>
+              <button class="detail-save" type="submit">Save</button>
+            </div>
+          </footer>
+        </div>
+        <div class="book-folio" aria-hidden="true"><span>CATALOGUE</span><span>02</span></div>
+      </form>
+    </div>
+  </dialog>
+<script src="demo-preview.js" defer></script></body>
+</html>
+
