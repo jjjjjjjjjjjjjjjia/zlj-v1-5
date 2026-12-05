@@ -1,7 +1,13 @@
 window.Circulation = (() => {
  const channel = new BroadcastChannel('local-image-versions');
  async function request(path, body) {
+  if (location.hostname.endsWith('.github.io')) {
+   throw Error('Image version sharing and timelines require the Python server. Open the project through that server to use these features.');
+  }
   const response = await fetch('/api/'+path, body ? {method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)} : {cache:'no-store'});
+  if (!response.headers.get('content-type')?.includes('application/json')) {
+   throw Error('The image version server returned an unexpected response.');
+  }
   const data = await response.json();
   if (!response.ok) throw Error(data.error || 'Local server unavailable.');
   return data;
