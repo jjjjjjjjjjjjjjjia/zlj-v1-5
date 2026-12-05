@@ -13,7 +13,19 @@ window.ArchiveTimeline=(()=>{
  }
  async function share(v){
   const id=epoch,p=photo;
-  try{links.textContent='Preparing link…';const record=v?.versionId?v:await rootRecord(p);const url=await api.share(record);
+  try{links.textContent='Preparing link…';
+   if(location.hostname.endsWith('.github.io')){
+    if(v?.number)throw Error('Sharing an edited version requires the online image version server.');
+    const catalog=await RecordArchive.catalogPhotos();
+    if(!catalog.some(item=>item.id===p.id))throw Error('This image is stored in your browser. Sharing it requires the online image version server.');
+    if(id!==epoch)return;
+    const url=new URL('images.html',location.href);
+    url.hash=p.id;
+    api.shareLinks(links,url.href);
+    links.firstChild.before(el('span','Public original image'));
+    return;
+   }
+   const record=v?.versionId?v:await rootRecord(p);const url=await api.share(record);
    if(id===epoch){await refresh();if(id===epoch)api.shareLinks(links,url);}}
   catch(e){if(id===epoch)links.textContent=e.message;}
  }
