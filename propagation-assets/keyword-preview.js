@@ -1,3 +1,4 @@
+import {categories} from './categories.js';
 const graph = document.querySelector('.map-container');
 const panel = document.querySelector('#circulation-details');
 const result = {
@@ -76,20 +77,90 @@ async function showDetails(origin, selected, label, category) {
   panel.hidden = false;
   trigger = [...graph.querySelectorAll('.node')].find(node => node.dataset.uri === origin.dataset.uri && origin.dataset.uri) || origin;
 }
-document.addEventListener('click', event => {
-  const source = event.target.closest('[data-source-details]');
-  if (source) {
-    showDetails(source);
-    return;
+const keywordPanel=document.querySelector('#circulation-keywords');
+const branchPlan={
+ 'Context Migration':['Emotional Intervention','Information Addition & Removal'],
+ 'Emotional Intervention':['Warmth','Nostalgia'],
+ 'Information Addition & Removal':['Annotation','Deletion'],
+ 'Visual Mutation':['Grain','Compression'],
+ 'Spatial Reconfiguration':['Cropping','Layering'],
+ 'Temporal Traces':['Ageing','Repetition'],
+ 'Warmth':['Colour shift','Everyday integration'],
+ 'Nostalgia':['Retro aesthetics','Commemoration'],
+ 'Annotation':['Handwriting','News framing'],
+ 'Deletion':['Concealment','Anonymisation'],
+ 'Public sharing':['Context Migration','Archiving']
+};
+const groupIcons=['initiative','research','artifact','path','editing','context'];
+let vocabulary=[];
+function findGroup(word){
+ return vocabulary.find(group=>group.name===word)||vocabulary.find(group=>group.words.includes(word));
+}
+function addSuggested(parent,word,group){
+ const api=window.archiveGraphController;
+ const photoId=parent._photoId||window.ArchivePhotoContext?.current.id;
+ const id=parent.uri.replace(/[^a-z0-9-]/gi,'-')+'-'+word.toLowerCase().replace(/[^a-z0-9-]/g,'-');
+ const node=api.insert({id,parent:parent.uri,word,photoId,relation:'evolution'},
+  group.words.includes(word)?group:{...group,words:[...group.words,word]});
+ if(node){
+  node._userPath=false;
+  node._suggestedTrail=[...(parent._suggestedTrail||[]),parent.title];
+ }
+ return node;
+}
+function choose(origin,node){
+ const api=window.archiveGraphController;
+ if(!api?.isReady()||!node)return;
+ const group=findGroup(node.title);
+ const visited=new Set([node.title,...(node._suggestedTrail||[])]);
+ const words=branchPlan[node.title]||[...(group?.words||[]),...vocabulary.map(item=>item.name)];
+ for(const word of words.filter(word=>!visited.has(word)&&findGroup(word)).slice(0,2)){
+  addSuggested(node,word,findGroup(word));
+ }
+ api.focusBranch(node.uri);
+ showDetails(origin,node,node.title,group?.name);
+}
+Promise.all([categories,window.ArchivePhotoReady]).then(([groups])=>{
+ vocabulary=groups;
+ const heading=el('h2','Keywords');
+ keywordPanel.append(heading);
+ const menu=el('div');
+ menu.className='circulation-keyword-groups';
+ for(const [index,group] of groups.entries()){
+  const item=el('section');
+  const title=el('button');
+  title.type='button';
+  const icon=el('span');icon.className='tab-icon icon-'+groupIcons[index];icon.setAttribute('aria-hidden','true');
+  title.append(icon,el('span',group.name));
+  const parent=()=>window.archiveGraphController?.find('nodes/'+group.slug);
+  title.onclick=()=>choose(title,parent());
+  item.append(title);
+  const words=el('div');words.className='circulation-keyword-words';
+  for(const word of group.words){
+   const button=el('button',word);
+   button.type='button';
+   button.onclick=()=>{
+    const base=parent();
+    if(base)choose(button,addSuggested(base,word,group));
+   };
+   words.append(button);
   }
-  const node = event.target.closest('.map-container .node');
-  if (!node || event.target.closest('.path-port')) return;
-  const selected = window.archiveGraphController?.find(node.dataset.uri);
-  if (selected?._version) event.stopPropagation();
-  const label = node.querySelector('.node-label h2')?.textContent.trim();
-  const category = node.querySelector('.node-label h3')?.textContent.trim();
-  showDetails(node, selected, label, category);
-}, true);
+  item.append(words);menu.append(item);
+ }
+ keywordPanel.append(menu);
+}).catch(()=>keywordPanel.replaceChildren(el('p','Keywords unavailable.')));
+document.addEventListener('click', event => {
+ const node=event.target.closest('.map-container .node');
+ if(!node||event.target.closest('.path-port'))return;
+ const selected=window.archiveGraphController?.find(node.dataset.uri);
+ if(!selected)return;
+ if(selected.uri==='/'){
+  showDetails(node,selected,'Source Image');
+  return;
+ }
+ event.stopPropagation();
+ choose(node,selected);
+},true);
 function labelNodes() {
   for (const node of graph.querySelectorAll('.node:not([role="button"])')) {
     node.tabIndex = 0;

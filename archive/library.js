@@ -30,13 +30,18 @@ function buildFilters() {
    button.onclick = () => {
     filter = name;
     if (name === 'My uploads') $('#search').value = '';
-    for (const item of filters.querySelectorAll('button')) {
+    for (const item of filters.querySelectorAll('button[aria-pressed]')) {
      item.classList.toggle('active',item === button);
      item.setAttribute('aria-pressed',item === button);
     }
     render();
    };
    group.append(button);
+  }
+  if(label==='Personal archive'){
+   const settingsButton=node('button','Settings','settings-link');
+   settingsButton.type='button';settingsButton.id='settings-trigger';
+   settingsButton.onclick=()=>settings.showModal();group.append(settingsButton);
   }
   return group;
  }));
@@ -47,16 +52,6 @@ function matchesFilter(photo) {
  if (filter === 'Web links') return photo.kind === 'web';
  return photo.categoryEn === filter || photo.tagsEn.some(tag => tag.toLowerCase() === filter.toLowerCase());
 }
-const layouts=['editorial','museum','contact','portfolio'];
-const layoutSelect=$('#archive-layout');
-let savedLayout;
-try{savedLayout=localStorage.getItem('visual-first-gallery-layout')}catch{}
-layoutSelect.value=layouts.includes(savedLayout)?savedLayout:layouts[0];
-document.body.dataset.archiveLayout=layoutSelect.value;
-layoutSelect.onchange=()=>{
- document.body.dataset.archiveLayout=layoutSelect.value;
- try{localStorage.setItem('visual-first-gallery-layout',layoutSelect.value)}catch{}
-};
 function render(){
  const q=$('#search').value.trim().toLowerCase();
  visible=photos.filter(p=>matchesFilter(p)&&[p.title,p.description,p.author,p.region,p.source,...p.tagsEn].concat(p.code,[...(p.analysis?.observations||[])]).join(' ').toLowerCase().includes(q));
@@ -94,7 +89,7 @@ function link(selector,url,label){const a=$(selector);a.textContent=label;a.hidd
 function show(index){if(!photos.length)return;current=(index+photos.length)%photos.length;const p=photos[current],s=p.imported||{};viewer.dataset.photoId=p.id;$('#photo-id').textContent=formatCode(p.code||current+1,photos.length)+' / '+photos.length;$('#full').hidden=!p.src;$('#no-image').hidden=!!p.src;if(p.src){$('#full').src=displayPhoto(p,'preview');$('#full').onclick=()=>{$('#full').src=p.src;};}else $('#full').removeAttribute('src');$('#full').alt=p.title;$('#pixel-caption').textContent=s.ratio||'';$('#image-stage').scrollTop=0;viewer.scrollTop=0;renderRecord(p);history.replaceState(null,'','#'+p.id);if(!viewer.open)viewer.showModal()}
 
 $('#close').onclick=()=>viewer.close();viewer.addEventListener('close',()=>history.replaceState(null,'',location.pathname));viewer.addEventListener('keydown',e=>{if(viewer.classList.contains('timeline-open')||e.target.closest?.('input,textarea,select,form,[contenteditable]'))return;if(e.key==='ArrowLeft')stepPhoto(-1);if(e.key==='ArrowRight')stepPhoto(1)});$('#search').oninput=()=>{render()};
-const settings=$('#settings-dialog');$('#settings-trigger').onclick=()=>settings.showModal();$('#settings-close').onclick=()=>settings.close();$('#choose-files').onclick=()=>$('#file-input').click();$('#import-button').onclick=()=>$('#file-input').click();
+const settings=$('#settings-dialog');$('#settings-close').onclick=()=>settings.close();$('#choose-files').onclick=()=>$('#file-input').click();$('#import-button').onclick=()=>$('#file-input').click();
 for (const button of settings.querySelectorAll('.settings-sections button')) {
  button.onclick = () => {
   for (const item of settings.querySelectorAll('.settings-sections button')) {

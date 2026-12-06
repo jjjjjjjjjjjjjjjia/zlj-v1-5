@@ -36,25 +36,18 @@ window.ArchivePhotoReady=(async()=>{
  const figure = el('figure');
  figure.className = 'circulation-source';
  const caption = el('figcaption',current.title);
+ const back=el('a');
+ back.href='images.html#'+encodeURIComponent(current.id);
+ back.setAttribute('aria-label','Back to Image Archive: '+current.title);
  if (current.src) {
-  const button = el('button');
-  button.type = 'button';
-  button.dataset.sourceDetails = '';
-  button.setAttribute('aria-label','View photo information for '+current.title);
-  button.setAttribute('aria-controls','circulation-details');
-  const preview = el('img');
-  preview.className = 'source-preview';
-  preview.alt = '';
-  preview.src = displayPhoto(current,'preview');
-  preview.onerror = () => { preview.hidden = true; button.textContent = 'View photo information'; };
-  button.append(preview);
-  figure.append(button);
- } else {
-  const button = el('button','View photo information');
-  button.type = 'button';
-  button.dataset.sourceDetails = '';
-  figure.append(button);
- }
+  const preview=el('img');
+  preview.className='source-preview';
+  preview.alt='';
+  preview.src=displayPhoto(current,'preview');
+  preview.onerror=()=>{ preview.hidden=true;back.textContent='Back to Image Archive'; };
+  back.append(preview);
+ } else back.textContent='Back to Image Archive';
+ figure.append(back);
  figure.append(caption);
  box.prepend(figure);
  document.querySelector('#app').append(box);
