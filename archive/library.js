@@ -70,7 +70,7 @@ function render(){
   const source=node('button','Source','source-link');
   source.type='button';source.setAttribute('aria-label','Source: '+p.title);source.onclick=open;
   meta.append(node('span','/'+formatCode(p.code,photos.length),'tile-meta'),source);
-  const circulation=node('a','↗','maximize-link');
+  const circulation=node('a','Circulation','maximize-link');
   circulation.title='Image circulation';
   circulation.href='index-of-class.html?'+new URLSearchParams({photo:p.id});
   circulation.setAttribute('aria-label','Image circulation: '+p.title);
