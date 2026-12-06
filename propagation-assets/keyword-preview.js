@@ -78,67 +78,82 @@ async function showDetails(origin, selected, label, category) {
   trigger = [...graph.querySelectorAll('.node')].find(node => node.dataset.uri === origin.dataset.uri && origin.dataset.uri) || origin;
 }
 const keywordPanel=document.querySelector('#circulation-keywords');
-const discoveries = {
- 'visual-mutation': ['Visual Information', 'visual-information', 'Compare what remains legible after an image is resized, compressed or retouched.'],
- 'spatial-reconfiguration': ['Framing', 'framing', 'Look at what the new boundary includes, omits or makes more prominent.'],
- 'temporal-traces': ['Archival Trace', 'archival-trace', 'Follow marks, dates and copies that help place an image in time.'],
- 'emotional-intervention': ['Audience Response', 'audience-response', 'Consider how framing and captions may affect different viewers.'],
- 'information-editing': ['Editorial Context', 'editorial-context', 'Check how added or removed details change the reading of the image.'],
- 'context-migration': ['New Audience', 'new-audience', 'Look for who sees the image next and what this audience knows about its source.']
+const branchPlan={
+ 'Context Migration':['Information Addition & Removal','Source Image','Emotional Intervention'],
+ 'Emotional Intervention':['Warmth','Nostalgia'],
+ 'Information Addition & Removal':['Annotation','Deletion'],
+ 'Visual Mutation':['Grain','Compression'],
+ 'Spatial Reconfiguration':['Cropping','Layering'],
+ 'Temporal Traces':['Ageing','Repetition'],
+ 'Warmth':['Colour shift','Everyday integration'],
+ 'Nostalgia':['Retro aesthetics','Commemoration'],
+ 'Annotation':['Handwriting','News framing'],
+ 'Deletion':['Concealment','Anonymisation'],
+ 'Public sharing':['Context Migration','Archiving']
 };
-function selectNode(origin,node,category){
- if(!node)return;
- for(const mark of graph.querySelectorAll('.expanded-keyword'))mark.classList.remove('expanded-keyword');
- const matching=[...graph.querySelectorAll('.node')].find(item=>item.dataset.uri===node.uri);
- matching?.classList.add('expanded-keyword');
- showDetails(origin,node,node.title,category);
+const groupIcons=['initiative','research','artifact','path','editing','context'];
+let vocabulary=[];
+function findGroup(word){
+ if(word==='Source Image')return {name:word,type:'home',words:[word]};
+ return vocabulary.find(group=>group.name===word)||vocabulary.find(group=>group.words.includes(word));
 }
-function discover(groups,context){
+function addSuggested(parent,word,group){
  const api=window.archiveGraphController;
- if(!api?.isReady())return false;
- const positions=api.snapshot();
- for(const group of groups){
-  const discovery=discoveries[group.slug];
-  if(!discovery)continue;
-  const [title,type,description]=discovery;
-  const parent='nodes/'+group.slug;
-  const branch=api.insert({id:'discovery-'+type,parent,word:title,photoId:context.current.id,relation:'evolution'}, {name:title,type,words:[title]});
-  if(branch){
-   branch._userPath=false;
-   branch._discoveryDescription=description;
-   branch._discoveryCategory=group.name;
-  }
+ const photoId=parent._photoId||window.ArchivePhotoContext?.current.id;
+ const id=parent.uri.replace(/[^a-z0-9-]/gi,'-')+'-'+word.toLowerCase().replace(/[^a-z0-9-]/g,'-');
+ const node=api.insert({id,parent:parent.uri,word,photoId,relation:'evolution'},
+  group.words.includes(word)?group:{...group,words:[...group.words,word]});
+ if(node){
+  node._userPath=false;
+  node._suggestedTrail=[...(parent._suggestedTrail||[]),parent.title];
  }
- api.render(positions);
- return true;
+ return node;
 }
-Promise.all([categories,window.ArchivePhotoReady]).then(([groups,context])=>{
+function choose(origin,node){
+ const api=window.archiveGraphController;
+ if(!api?.isReady()||!node)return;
+ const group=findGroup(node.title);
+ const visited=new Set([node.title,...(node._suggestedTrail||[])]);
+ if(node.title!=='Source Image'){
+  const positions=api.snapshot();
+  const words=new Set([...(branchPlan[node.title]||[]),...(group?.words||[]),...vocabulary.map(item=>item.name)]);
+  for(const word of [...words].filter(word=>!visited.has(word)&&findGroup(word)).slice(0,3)){
+   addSuggested(node,word,findGroup(word));
+  }
+  api.expandBranch(node.uri,positions);
+ }
+ showDetails(origin,node,node.title,group?.name);
+}
+Promise.all([categories,window.ArchivePhotoReady]).then(([groups])=>{
+ vocabulary=groups;
+ const heading=el('h2','Keywords');
+ keywordPanel.append(heading);
  const menu=el('div');
  menu.className='circulation-keyword-groups';
- for(const group of groups){
+ for(const [index,group] of groups.entries()){
   const item=el('section');
-  const button=el('button');
-  button.type='button';
-  const icon=el('span');
-  icon.className='tab-icon icon-'+group.type;
-  icon.setAttribute('aria-hidden','true');
-  button.append(icon,el('span',group.name));
-  button.onclick=()=>selectNode(button,window.archiveGraphController?.find('nodes/'+group.slug),group.name);
-  item.append(button);
+  const title=el('button');
+  title.type='button';
+  const icon=el('span');icon.className='tab-icon icon-'+groupIcons[index];icon.setAttribute('aria-hidden','true');
+  title.append(icon,el('span',group.name));
+  const parent=()=>window.archiveGraphController?.find('nodes/'+group.slug);
+  title.onclick=()=>choose(title,parent());
+  item.append(title);
   menu.append(item);
  }
- keywordPanel.replaceChildren(el('h2','Keywords'),menu);
- if(!discover(groups,context)){
-  window.addEventListener('archive-graph-ready',()=>discover(groups,context),{once:true});
- }
+ keywordPanel.append(menu);
 }).catch(()=>keywordPanel.replaceChildren(el('p','Keywords unavailable.')));
 document.addEventListener('click', event => {
  const node=event.target.closest('.map-container .node');
  if(!node||event.target.closest('.path-port'))return;
  const selected=window.archiveGraphController?.find(node.dataset.uri);
  if(!selected)return;
+ if(selected.uri==='/'){
+  showDetails(node,selected,'Source Image');
+  return;
+ }
  event.stopPropagation();
- selectNode(node,selected,selected._discoveryCategory||selected.summary);
+ choose(node,selected);
 },true);
 function labelNodes() {
   for (const node of graph.querySelectorAll('.node:not([role="button"])')) {
