@@ -12,3 +12,20 @@
 #photo-viewer .minimal-section:nth-child(2) .direct-value {font: 400 15px/1.55 var(--reading);}
 #photo-viewer .minimal-record .direct-value:focus-visible {text-decoration: underline; text-underline-offset: 4px;}
 @media(max-width:600px){.gallery-dark .grid {grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px 12px;}}
+
+.archive-tile { min-width: 0; }
+.gallery-dark .grid .archive-tile .tile { width: 100%; }
+.maximize-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  max-width: 100%;
+  margin-top: 5px;
+  padding: 3px 8px;
+  border: 1px solid currentColor;
+  color: var(--secondary);
+  font: 500 12px/1.35 var(--ui);
+  text-decoration: none;
+}
+.maximize-link:hover, .maximize-link:focus-visible { color: #fff; }
+.record-keywords span { color: var(--secondary); font: 14px/1.6 var(--ui); }

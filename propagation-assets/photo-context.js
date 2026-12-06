@@ -33,14 +33,25 @@ window.ArchivePhotoReady=(async()=>{
   if (matches.length === 1) switchPhoto(matches[0].id);
  };
  box.append(label, search, list);
+ const figure = el('figure');
+ figure.className = 'circulation-source';
  if (current.src) {
   const preview = el('img');
   preview.className = 'source-preview';
-  preview.alt = '';
+  preview.alt = current.title;
   preview.src = displayPhoto(current,"preview");
   preview.onerror = () => {preview.hidden = true;};
-  box.append(preview);
+  figure.append(preview);
  }
+ const welcome = el('figcaption');
+ welcome.append(
+  el('h1','Image Circulation'),
+  el('p','Start with the source photograph.'),
+  el('p','Follow how edits change the image.'),
+  el('p','Explore what changes when the image reaches a new context.')
+ );
+ figure.append(welcome);
+ box.append(figure);
  const date = RecordArchive.cleanDate(current.dateRecorded || current.year);
  const number = RecordArchive.code(current,photos.length).slice(1);
  box.append(el('small',date === 'Not recorded' ? number : number+' / '+date));
@@ -54,6 +65,21 @@ window.ArchivePhotoReady=(async()=>{
   description.className = 'current-photo-description';
   box.append(description);
  }
+ const impact = el('details');
+ impact.className = 'circulation-outcomes';
+ impact.append(el('summary','Image impact & outcomes'));
+ const history = current.provenance?.earlierCirculation;
+ if (history) impact.append(el('p',history));
+ const pixels = RecordArchive.pixelState(current);
+ if (pixels.initial?.width && pixels.current?.width) {
+  impact.append(el('p','Image dimensions · '+RecordArchive.dimensions(pixels.initial)+' → '+RecordArchive.dimensions(pixels.current)));
+ }
+ const compare = el('button','Compare source and tone study');
+ compare.type = 'button';
+ compare.dataset.contextCompare = '';
+ compare.disabled = !current.src;
+ impact.append(compare);
+ box.append(impact);
  const link = el('a','View record');
  link.href = 'images.html#'+encodeURIComponent(current.id);
  const name = el('input');

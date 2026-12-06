@@ -43,10 +43,8 @@ window.ArchiveTimeline=(()=>{
  function bind(p,root){
   ++epoch;contributor="";scope="Ancestry";photo=p;rows=[];selected=null;signature='';closeTree();
   trigger=el('button','Timeline');trigger.className='timeline-trigger';
-  const circulation=el('a','Image Circulation');
-  circulation.href='index-of-class.html?'+new URLSearchParams({photo:p.id});
   const actions=el('div');actions.className='record-actions';
-  actions.append(trigger,circulation);root.append(actions);
+  actions.append(trigger);root.append(actions);
   trigger.onclick=()=>{selected=null;scale=1;fitActive=true;viewer.classList.add('timeline-open');panel.hidden=false;links.replaceChildren();$('#record-share').hidden=true;draw();panel.querySelector('header button').focus();refresh();};
   $('#record-share').onclick=()=>share(null);refresh();
  }
