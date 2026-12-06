@@ -47,7 +47,49 @@ function matchesFilter(photo) {
  if (filter === 'Web links') return photo.kind === 'web';
  return photo.categoryEn === filter || photo.tagsEn.some(tag => tag.toLowerCase() === filter.toLowerCase());
 }
-function render(){const q=$('#search').value.trim().toLowerCase();visible=photos.filter(p=>matchesFilter(p)&&[p.title,p.description,p.author,p.region,p.source,...p.tagsEn].concat(p.code,[...(p.analysis?.observations||[])]).join(' ').toLowerCase().includes(q));grid.replaceChildren(...visible.map(p=>{const b=node('button',null,'tile'),box=node('span',null,'picture');if(p.src){const img=node('img');img.src=displayPhoto(p,"thumb");img.alt=p.title;if(p.imported?.width){img.width=p.imported.width;img.height=p.imported.height}img.loading='lazy';img.decoding='async';img.onerror=()=>box.replaceChildren(node('span','Image unavailable','reference-placeholder'));box.append(img)}else box.append(node('span','WEB REFERENCE','reference-placeholder'));b.setAttribute('aria-label',p.title);b.title=p.title;b.dataset.photoId=p.id;b.append(box,node('span',p.title,'tile-title'),node('span','/'+formatCode(p.code||photos.indexOf(p)+1,photos.length),'tile-meta'));b.onclick=()=>show(photos.indexOf(p));const card=node('div',null,'archive-tile');const maximize=node('a','In Maximization','maximize-link');maximize.href='index-of-class.html?'+new URLSearchParams({photo:p.id});maximize.setAttribute('aria-label','In Maximization: '+p.title);card.append(b,maximize);return card}));const resultCount=$('#result-count');resultCount.hidden=filter==='All'&&!q;resultCount.textContent=`${visible.length} results${filter==='All'?'':' · '+filter}`;$('#empty').hidden=visible.length>0;$('#empty').textContent=filter==='My uploads'&&!q?(storageFailed?'Saved uploads are temporarily unavailable.':'No uploads saved in this browser profile.'):'No images found. Try another search.';$('#total-count').textContent=photos.filter(p=>p.src).length+' photographs total';}
+const layouts=['editorial','museum','contact','portfolio'];
+const layoutSelect=$('#archive-layout');
+let savedLayout;
+try{savedLayout=localStorage.getItem('visual-first-gallery-layout')}catch{}
+layoutSelect.value=layouts.includes(savedLayout)?savedLayout:layouts[0];
+document.body.dataset.archiveLayout=layoutSelect.value;
+layoutSelect.onchange=()=>{
+ document.body.dataset.archiveLayout=layoutSelect.value;
+ try{localStorage.setItem('visual-first-gallery-layout',layoutSelect.value)}catch{}
+};
+function render(){
+ const q=$('#search').value.trim().toLowerCase();
+ visible=photos.filter(p=>matchesFilter(p)&&[p.title,p.description,p.author,p.region,p.source,...p.tagsEn].concat(p.code,[...(p.analysis?.observations||[])]).join(' ').toLowerCase().includes(q));
+ grid.replaceChildren(...visible.map(p=>{
+  const open=()=>show(photos.indexOf(p));
+  const tile=node('button',null,'tile'),picture=node('span',null,'picture');
+  tile.type='button';tile.dataset.photoId=p.id;tile.setAttribute('aria-label',p.title);tile.onclick=open;
+  if(p.src){
+   const img=node('img');img.src=displayPhoto(p,'thumb');img.alt=p.title;
+   if(p.imported?.width){img.width=p.imported.width;img.height=p.imported.height}
+   img.loading='lazy';img.decoding='async';img.onerror=()=>picture.replaceChildren(node('span','Image unavailable','reference-placeholder'));picture.append(img);
+  }else picture.append(node('span','Web reference','reference-placeholder'));
+  tile.append(picture,node('span',p.title,'tile-title'));
+  const card=node('article',null,'archive-tile');
+  const meta=node('div',null,'tile-footer');
+  const source=node('button','Source','source-link');
+  source.type='button';source.setAttribute('aria-label','Source: '+p.title);source.onclick=open;
+  meta.append(node('span','/'+formatCode(p.code,photos.length),'tile-meta'),source);
+  const circulation=node('a','Image circulation','maximize-link');
+  circulation.href='index-of-class.html?'+new URLSearchParams({photo:p.id});
+  circulation.setAttribute('aria-label','Image circulation: '+p.title);
+  const actions=node('div',null,'tile-actions');
+  if(p.kind==='web')actions.append(node('span','Web links','web-entry-label'));
+  actions.append(circulation);
+  card.append(tile,meta,actions);
+  return card;
+ }));
+ const resultCount=$('#result-count');resultCount.hidden=filter==='All'&&!q;
+ resultCount.textContent=visible.length+' results'+(filter==='All'?'':' · '+filter);
+ $('#empty').hidden=visible.length>0;
+ $('#empty').textContent=filter==='My uploads'&&!q?(storageFailed?'Saved uploads are temporarily unavailable.':'No uploads saved in this browser profile.'):'No images found. Try another search.';
+ $('#total-count').textContent=photos.filter(p=>p.src).length+' photographs total';
+}
 function link(selector,url,label){const a=$(selector);a.textContent=label;a.hidden=!url;if(url)a.href=url;else a.removeAttribute('href')}
 function show(index){if(!photos.length)return;current=(index+photos.length)%photos.length;const p=photos[current],s=p.imported||{};viewer.dataset.photoId=p.id;$('#photo-id').textContent=formatCode(p.code||current+1,photos.length)+' / '+photos.length;$('#full').hidden=!p.src;$('#no-image').hidden=!!p.src;if(p.src){$('#full').src=displayPhoto(p,'preview');$('#full').onclick=()=>{$('#full').src=p.src;};}else $('#full').removeAttribute('src');$('#full').alt=p.title;$('#pixel-caption').textContent=s.ratio||'';$('#image-stage').scrollTop=0;viewer.scrollTop=0;renderRecord(p);history.replaceState(null,'','#'+p.id);if(!viewer.open)viewer.showModal()}
 
@@ -113,7 +155,66 @@ $('#file-input').onchange=async event=>{
   }
   for(const photo of imported) if(photo.importDescription!=='reviewed') importAnalysisQueue=importAnalysisQueue.then(()=>fillImportDraft(photo)).catch(()=>{});
 };
-$('#reference-form').onsubmit=async e=>{e.preventDefault();const button=$('#save-reference');button.disabled=true;$('#reference-status').textContent='Saving reference…';try{const source=safeURL($('#reference-url').value),image=safeURL($('#reference-image').value)||(/\.(jpe?g|png|webp|gif|avif)(?:[?#]|$)/i.test(source)?source:''),title=$('#reference-title').value.trim()||new URL(source).hostname;const p=personalBase('web',title);p.source=source;p.collection=source;p.provenance.collection=new URL(source).hostname;p.author=$('#reference-author').value.trim()||'Not supplied';p.description=$('#reference-notes').value.trim();p.provenance.origin=$('#reference-origin').value;p.tagsEn=$('#reference-tags').value.split(',').map(x=>x.trim()).filter(Boolean);if(!p.tagsEn.length)p.tagsEn=['Web reference'];if(image){const size=await measure(image);p.src=image;p.imported=state(size,'Linked image',null)}await save(p);recordActivity(p.id,'Web reference added',p.source);filter='Web links';await refresh();e.target.reset();$('#reference-status').textContent='Reference saved in this browser.'}catch(err){$('#reference-status').textContent=err.message||'Could not save this reference. Browser storage may be full.'}finally{button.disabled=false}};
+function directImage(url){
+ return /\.(?:jpe?g|png|webp|gif|avif|svg)(?:[?#]|$)/i.test(url);
+}
+async function readPublicPreview(source){
+ const url=new URL(source);
+ if(url.username||url.password||!url.hostname.includes('.')||url.hostname.endsWith('.local'))throw Error('Enter a public webpage URL for preview lookup.');
+ url.hash='';
+ const endpoint=new URL('https://api.microlink.io/');
+ endpoint.searchParams.set('url',url.href);
+ const response=await fetch(endpoint,{signal:AbortSignal.timeout(12000),referrerPolicy:'no-referrer'});
+ if(!response.ok)throw Error('The preview service could not read this website.');
+ const {status,data}=await response.json();
+ if(status!=='success'||!data)throw Error('The website did not return a public preview.');
+ const text=(value,limit)=>typeof value==='string'?value.trim().slice(0,limit):'';
+ let image='';
+ try{image=safeURL(data.image?.url||'')}catch{}
+ return {title:text(data.title,240),description:text(data.description,2000),
+  webMetadata:{author:text(data.author,200),publisher:text(data.publisher,200),date:text(data.date,80)},image};
+}
+async function attachReferencePreview(record,url){
+ try{
+  const size=await measure(url);
+  record.src=url;
+  record.imported=state(size,'Linked image',null);
+  return true;
+ }catch{return false}
+}
+$('#reference-form').onsubmit=async event=>{
+ event.preventDefault();
+ const button=$('#save-reference'),feedback=$('#reference-status');
+ button.disabled=true;
+ feedback.textContent='Saving reference…';
+ try{
+  const source=safeURL($('#reference-url').value.trim());
+  const direct=directImage(source);
+  const image=safeURL($('#reference-image').value.trim())||(direct?source:'');
+  let preview, note='';
+  if(!direct&&$('#reference-lookup').checked){
+   feedback.textContent='Reading the public preview…';
+   try{preview=await readPublicPreview(source)}catch{note=' Public preview unavailable. You can add a direct image URL or enter source notes.'}
+  }
+  const p=personalBase('web',$('#reference-title').value.trim()||preview?.title||new URL(source).hostname);
+  p.source=source;p.collection=source;p.provenance.collection=new URL(source).hostname;
+  p.author=$('#reference-author').value.trim()||'Not supplied';
+  p.description=$('#reference-notes').value.trim()||preview?.description||'';
+  p.provenance.origin=$('#reference-origin').value;
+  p.tagsEn=$('#reference-tags').value.split(',').map(x=>x.trim()).filter(Boolean);
+  if(!p.tagsEn.length)p.tagsEn=['Web reference'];
+  if(preview)p.webMetadata=preview.webMetadata;
+  const previewImage=image||preview?.image;
+  if(previewImage&&!await attachReferencePreview(p,previewImage)){
+   if(image)throw Error('The direct image could not be loaded. Check its URL or leave the field blank.');
+   note=' The website supplied a preview image that could not be loaded.';
+  }else if(preview&&!previewImage)note=' This page did not provide a preview image.';
+  await save(p);recordActivity(p.id,'Web reference added',p.source);
+  filter='Web links';$('#search').value='';await refresh();event.target.reset();
+  feedback.textContent='Reference saved in this browser.'+note;
+ }catch(error){feedback.textContent=error.message||'Could not save this reference.'}
+ finally{button.disabled=false}
+};
 window.addEventListener('hashchange',()=>{
  const index=photos.findIndex(p=>p.id===location.hash.slice(1));
  if(index>=0)show(index);
@@ -167,7 +268,33 @@ function renderRecord(p){
  const heading=keywords.querySelector('h3');heading.tabIndex=0;heading.setAttribute('role','button');heading.setAttribute('aria-label','Edit keywords');function editKeywords(){if(keywords.querySelector('[contenteditable]'))return;terms.hidden=true;const field=editable(keywords,'Keywords',p.tagsEn.join(', '),v=>({tagsEn:v.split(',').map(x=>x.trim()).filter(Boolean)}));const blur=field.onblur;field.onblur=async()=>{await blur();const updated=photos.find(x=>x.id===p.id)||p;p.tagsEn=updated.tagsEn;renderKeywords(updated.tagsEn);terms.hidden=false;field.remove()};field.focus()}heading.onclick=editKeywords;heading.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();editKeywords()}};
  const pixels=section('Pixels'),pair=node('div',null,'record-pixels'),initial=p.initialPixels||p.imported,current=p.imported;for(const [label,size]of [['Initial',initial],['Current',current]]){const item=node('div');item.append(node('span',label),node('p',RecordArchive.dimensions(size)));pair.append(item)}pixels.append(pair);if(initial?.width&&current?.width){const changed=initial.width!==current.width||initial.height!==current.height;pixels.append(node('p',changed?'Dimensions changed':'Unchanged','pixel-change'))}
  const file=node('input'),replace=node('button','Replace image','replace-image');file.type='file';file.accept='image/*';file.hidden=true;replace.type='button';replace.onclick=()=>file.click();file.onchange=async()=>{const selected=file.files[0];if(!selected)return;let url;try{if(!selected.type.startsWith('image/'))throw Error('Choose an image file.');url=URL.createObjectURL(selected);const size=await measure(url),next=state(size,selected.type.split('/')[1].toUpperCase(),selected.size);await commitRecord(p,{blob:selected,initialPixels:initial,imported:next},'Image file replaced',RecordArchive.dimensions(current)+' → '+RecordArchive.dimensions(next));}catch(error){message.textContent=error.message||'Could not replace image.'}finally{if(url)URL.revokeObjectURL(url)}};pixels.append(replace,file);
- const source=section('Source'),date=RecordArchive.cleanDate(p.dateRecorded||(p.kind==='local'?'':p.provenance?.origin)||p.year||'');editable(source,'Source date',date==='Not recorded'?'':date,v=>({dateRecorded:v}));editable(source,'Source person',(p.author||'').replace(/^The original uploader was (.+?) at .*$/i,'$1'),v=>({author:v}));if(['sky-reference','landscape-reference'].includes(p.archiveCollection)){const credit=node('a','NASA source record','replace-image');credit.href=p.source;credit.target='_blank';credit.rel='noopener noreferrer';source.append(credit)}root.append(message);ArchiveTimeline.bind(p,root);
+ const source=section('Source');
+ if(p.kind==='web'&&p.source){
+  const website=node('a','Open source webpage');website.href=safeURL(p.source);website.rel='noopener noreferrer';website.target='_blank';source.append(website);
+  const metadata=p.webMetadata||{};
+  for(const [label,value] of [['Page author',metadata.author],['Publisher',metadata.publisher],['Page date',metadata.date?.slice(0,10)]]){
+   if(value)source.append(node('p',label+' · '+value));
+  }
+  if(!p.src||!p.description){
+   const update=node('button','Look up public preview with Microlink','replace-image');update.type='button';
+   update.onclick=async()=>{
+    update.disabled=true;message.textContent='Reading the public preview…';
+    try{
+     const preview=await readPublicPreview(p.source);
+     const latest=photos.find(item=>item.id===p.id);
+     if(!latest)return;
+     const patch={webMetadata:preview.webMetadata};
+     if(!latest.description && preview.description)patch.description=preview.description;
+     if(latest.title===new URL(latest.source).hostname && preview.title)patch.title=preview.title;
+     if(!latest.src && preview.image)await attachReferencePreview(patch,preview.image);
+     await commitRecord(latest,patch,'Web reference updated',latest.source,viewer.open&&viewer.dataset.photoId===p.id);
+    }catch(error){message.textContent=error.message}
+    finally{update.disabled=false}
+   };
+   source.append(update);
+  }
+ }
+ const date=RecordArchive.cleanDate(p.dateRecorded||(p.kind==='local'?'':p.provenance?.origin)||p.year||'');editable(source,'Source date',date==='Not recorded'?'':date,v=>({dateRecorded:v}));editable(source,'Source person',(p.author||'').replace(/^The original uploader was (.+?) at .*$/i,'$1'),v=>({author:v}));if(['sky-reference','landscape-reference'].includes(p.archiveCollection)){const credit=node('a','NASA source record','replace-image');credit.href=p.source;credit.target='_blank';credit.rel='noopener noreferrer';source.append(credit)}root.append(message);ArchiveTimeline.bind(p,root);
 }
 
 
