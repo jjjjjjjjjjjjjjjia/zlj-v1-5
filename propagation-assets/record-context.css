@@ -27,3 +27,42 @@
   .photo-switcher:focus-within { max-height: 62dvh; }
   .circulation-source .source-preview { height: 150px; }
 }
+
+/* The graph stays visible while details open on the same canvas. */
+.archive-graph .page { visibility: hidden; pointer-events: none; }
+.archive-graph .node-label h3 { display: none; }
+.archive-graph .map-container .node .node-inner {
+  width: 34px !important;
+  height: 34px !important;
+  background-size: 34px 34px !important;
+}
+.archive-graph .photo-switcher {
+  inset: 70px auto auto 24px;
+  width: min(210px, 32vw);
+  max-height: none;
+  overflow: visible;
+  padding: 8px;
+}
+.archive-graph .circulation-source { margin: 0 0 8px; background: transparent; }
+.archive-graph .circulation-source button { display: block; width: 100%; padding: 0; border: 0; cursor: pointer; }
+.archive-graph .circulation-source .source-preview { width: 100%; height: auto; max-height: 130px; object-fit: contain; }
+.archive-graph .circulation-source figcaption { position: static; padding: 6px 0 0; color: var(--graph-text); }
+.archive-graph .photo-switcher label { margin: 0; }
+.archive-graph .circulation-details {
+  z-index: 225;
+  inset: auto 20px 20px auto;
+  width: min(370px, calc(100vw - 40px));
+  max-height: min(58dvh, 440px);
+  overflow: auto;
+}
+.archive-graph .circulation-details[hidden] { display: none; }
+.archive-graph .circulation-assessment h2 { font-size: 16px; margin: 0 0 8px; }
+.archive-graph .circulation-assessment h3 { font-size: 12px; margin: 10px 0 2px; padding: 0; border: 0; }
+.archive-graph .circulation-assessment p { margin: 0 0 6px; }
+.archive-graph .circulation-detail-actions { margin: 8px 0; }
+.archive-graph .circulation-assessment input { max-width: 100%; }
+@media (max-width: 600px) {
+  .archive-graph .photo-switcher { inset: 65px auto auto 12px; width: min(145px, 42vw); }
+  .archive-graph .circulation-source .source-preview { max-height: 84px; }
+  .archive-graph .circulation-details { inset: auto 12px 12px; width: auto; max-height: 46dvh; }
+}

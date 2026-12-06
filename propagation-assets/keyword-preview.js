@@ -1,181 +1,110 @@
-import {categories} from './categories.js';
-import {noisePhotoId, renderNoise} from './noise-effect.js';
-const graph=document.querySelector('.map-container');
-const preview=document.createElement('button');preview.type='button';preview.className='node-hover-photo';preview.setAttribute('aria-label','Open source image information');
-let activeNode,showTimer,hideTimer,sourcePhoto,activeWord='',activeCategory='',generation=0;
-const el=(tag,text)=>{const n=document.createElement(tag);if(text)n.textContent=text;return n};
-const sourceReady=window.ArchivePhotoReady.then(context=>{sourcePhoto=context.current;return sourcePhoto}).catch(()=>null);
-let activePhoto, activeNoise=false;
-const isNoise=(p,word,uri)=>p?.id===noisePhotoId&&(uri==='nodes/visual-mutation'||/^(?:Visual Mutation|Noise)$/i.test(word));
-const keywordBank=categories.then(groups=>new Set(groups.flatMap(g=>g.words))).catch(()=>new Set());
-const panel=document.createElement('dialog');panel.className='image-info-panel';panel.setAttribute('aria-label','Source image information');const top=el('div');top.className='image-info-top';top.append(el('span','Source Image'));const close=el('button','Close');close.type='button';close.onclick=()=>panel.close();top.append(close);const body=el('section');body.className='image-info-body';panel.append(top,body);document.body.append(panel);
-function dismiss(){generation++;clearTimeout(showTimer);clearTimeout(hideTimer);activeNode?.classList.remove('preview-active');activeNode=undefined;preview.remove();preview.replaceChildren()}
-function deferHide(){clearTimeout(hideTimer);hideTimer=setTimeout(dismiss,300)}
-async function show(node){const request=generation;await sourceReady;const data=window.archiveGraphController?.find(node.dataset.uri),p=window.ArchivePhotoContext?.find(data?._photoId)||sourcePhoto;if(!p?.src||activeNode!==node||!node.isConnected||request!==generation)return;const image=el('img');image.src=data?._version?.thumbnailPath||displayPhoto(p,"thumb");image.alt=p.title;
-try{await image.decode()}catch{return}
-if(activeNode!==node||request!==generation||!node.isConnected)return;
-const rect=node.getBoundingClientRect(),center=rect.left+rect.width/2;
-const width=Math.min(150,innerWidth-24,150*image.naturalWidth/image.naturalHeight);
-const height=width*image.naturalHeight/image.naturalWidth;
-const clamped=Math.max(width/2+12,Math.min(innerWidth-width/2-12,center));
-preview.style.width=width+'px';
-preview.style.setProperty('--preview-shift',(clamped-center)+'px');
-preview.classList.toggle('below',rect.top<height+27 && innerHeight-rect.bottom>rect.top);
-activePhoto=p;activeWord=node.querySelector('.node-label h2')?.textContent?.trim()||'Source Image';activeNoise=isNoise(p,activeWord,node.dataset.uri);let thumbnail=image;if(activeNoise){try{const canvas=el('canvas');renderNoise(canvas,image,1);canvas.setAttribute('aria-hidden','true');thumbnail=canvas}catch{}}preview.replaceChildren(thumbnail);activeCategory=node.querySelector('.node-label h3')?.textContent?.trim()||'Original image state';preview.setAttribute('aria-label','Open source image information for '+activeWord);node.classList.add('preview-active');node.append(preview)}
-function begin(node){clearTimeout(hideTimer);if(activeNode===node)return;dismiss();activeNode=node;showTimer=setTimeout(()=>show(node),800)}
-graph.addEventListener('pointerover',e=>{if(e.pointerType==='touch'||e.buttons)return;const node=e.target.closest('.node');if(node&&node.querySelector('.node-inner'))begin(node)});
-graph.addEventListener('pointerout',e=>{if(!activeNode||!activeNode.contains(e.target))return;if(activeNode.contains(e.relatedTarget))return;deferHide()});
-preview.addEventListener('pointerenter',()=>clearTimeout(hideTimer));preview.addEventListener('pointerleave',e=>{if(!activeNode?.contains(e.relatedTarget))deferHide()});
-for(const type of ['pointerdown','mousedown','touchstart'])preview.addEventListener(type,e=>e.stopPropagation());
-preview.addEventListener('click',async e=>{e.preventDefault();e.stopPropagation();await sourceReady;if(!activePhoto)return;const p=activePhoto,word=activeWord,category=activeCategory,noise=activeNoise,selected=window.archiveGraphController?.find(activeNode?.dataset.uri);renderImagePanel(p,word,category,selected,await keywordBank,noise);dismiss();panel.showModal()});
-
-function imageComparison(p) {
-  const figure=el('figure');
-  figure.className='image-compare';
-  const stage=el('div');
-  stage.className='image-compare-stage';
-  const original=el('img'), treated=el('img');
-  original.src=treated.src=displayPhoto(p,"preview");
-  original.alt=p.title;
-  treated.alt='';
-  treated.className='compare-tinted';
-  stage.append(original,treated);
-  const controls=el('label');
-  controls.className='image-compare-controls';
-  controls.append(el('span','Context Migration · tone study'));
-  const slider=el('input');
-  slider.type='range';
-  slider.min='0';
-  slider.max='100';
-  slider.value='0';
-  slider.setAttribute('aria-label','Reveal the tone study');
-  const key=el('span');
-  key.className='image-compare-key';
-  key.append(el('span','Source'),el('span','Tone study'));
-  const output=el('output');
-  function update(){
-    stage.style.setProperty('--comparison',slider.value+'%');
-    output.value=slider.value+'% tone study';
-    slider.setAttribute('aria-valuetext',output.value);
-  }
-  slider.addEventListener('input',update);
-  update();
-  controls.append(slider,key,output);
-  figure.append(stage,controls);
-  return figure;
+const graph = document.querySelector('.map-container');
+const panel = document.querySelector('#circulation-details');
+const result = {
+  'Visual Mutation': ['Compare visible detail, colour and grain with the source.', 'Repeated compression can erase fine detail and make the image harder to verify. Preserve a full-resolution copy.'],
+  'Spatial Reconfiguration': ['Check what a crop or rearrangement brings into focus and what falls outside the frame.', 'A later viewer may interpret the subject differently without the surrounding scene. Keep the source framing available.'],
+  'Temporal Traces': ['Separate visible wear or fading from later edits. Date changes only when the source supports it.', 'Re-use can turn signs of age into a visual style and obscure when the image was actually made. Retain the earliest known date.'],
+  'Emotional Intervention': ['Compare how tone, captions and framing affect the mood.', 'A later caption may change how viewers read the same expression or event. Keep the original description alongside the reinterpretation.'],
+  'Information Addition & Removal': ['Record what was added, removed or obscured and which details can still be verified.', 'A widely copied annotation may be mistaken for original evidence. Label added material and keep the original available.'],
+  'Context Migration': ['Compare the image’s purpose and audience wherever a new use is documented.', 'A future repost can lose its caption, credit or original purpose. Carry the source and date forward with the image.']
+};
+const general = [
+  'Use the source image as the baseline. Compare framing, visible detail and captions when a later version is available.',
+  'If the image circulates without its source, viewers may lose the original context. Keep the credit, date and earlier versions with any future reuse.'
+];
+const el = (tag, text) => {
+  const node = document.createElement(tag);
+  if (text) node.textContent = text;
+  return node;
+};
+let selection = 0;
+let trigger;
+function closeDetails() {
+  selection++;
+  panel.hidden = true;
+  trigger?.focus();
 }
-
-
-function noiseComparison(p, current) {
-  const figure=el('figure');
-  figure.className='image-compare';
-  const image=el('img');
-  image.src=displayPhoto(p,"preview");
-  image.alt=p.title;
-  const canvas=el('canvas');
-  canvas.className='noise-canvas';
-  canvas.setAttribute('role','img');
-  canvas.setAttribute('aria-label',p.title+' with localised grain');
-  canvas.hidden=true;
-  const controls=el('label');
-  controls.className='image-compare-controls';
-  controls.append(el('span','Noise'));
-  const slider=el('input');
-  slider.type='range';
-  slider.min='0';
-  slider.max='100';
-  slider.value='60';
-  slider.disabled=true;
-  slider.setAttribute('aria-label','Noise intensity');
-  const output=el('output');
-  output.value=slider.value+'%';
-  let frame;
-  function update() {
-    const value=Number(slider.value);
-    output.value=value+'%';
-    slider.setAttribute('aria-valuetext',output.value);
-    cancelAnimationFrame(frame);
-    frame=requestAnimationFrame(()=>{
-      try {
-        const size=renderNoise(canvas,image,value/100);
-        current.textContent=RecordArchive.dimensions(size);
-        canvas.hidden=false;
-        image.hidden=true;
-      } catch {
-        output.value='Noise preview unavailable';
-        slider.disabled=true;
+async function showDetails(origin, selected, label, category) {
+  const id = ++selection;
+  const context = await window.ArchivePhotoReady.catch(() => null);
+  if (!context || id !== selection) return;
+  const photo = context.find(selected?._photoId) || context.current;
+  const version = selected?._version;
+  const top = el('div');
+  top.className = 'image-info-top';
+  const close = el('button', 'Close');
+  close.type = 'button';
+  close.onclick = closeDetails;
+  top.append(el('strong', photo.title), close);
+  const content = el('section');
+  content.className = 'image-info-body circulation-assessment';
+  const heading = label && label !== 'Source Image' ? label : 'Image assessment';
+  const [assessment, impact] = result[category] || result[label] || general;
+  content.append(el('h2', heading), el('p', assessment));
+  if (version) {
+    content.append(el('h3', 'Recorded change'), el('p', 'V' + String(version.number).padStart(2, '0') + ' · ' + (version.contributor || 'Contributor not recorded')));
+  } else {
+    const history = photo.provenance?.earlierCirculation;
+    if (history) content.append(el('h3', 'Documented circulation'), el('p', history));
+  }
+  content.append(el('h3', 'Potential future impact'), el('p', impact));
+  const actions = el('div');
+  actions.className = 'circulation-detail-actions';
+  const share = el('button', 'Share');
+  share.type = 'button';
+  const links = el('div');
+  links.setAttribute('role', 'status');
+  share.onclick = async () => {
+    try {
+      if (version) {
+        Circulation.shareLinks(links, await Circulation.share(version));
+        return;
       }
-    });
+      const publicPhotos = await RecordArchive.catalogPhotos();
+      if (!publicPhotos.some(item => item.id === photo.id)) {
+        links.textContent = 'Sharing this browser upload requires the online image version server.';
+        return;
+      }
+      const url = new URL('share.html', location.href);
+      url.searchParams.set('photo', photo.id);
+      Circulation.shareLinks(links, url.href);
+    } catch (error) { links.textContent = error.message; }
+  };
+  actions.append(share);
+  content.append(actions, links);
+  panel.replaceChildren(top, content);
+  panel.hidden = false;
+  trigger = [...graph.querySelectorAll('.node')].find(node => node.dataset.uri === origin.dataset.uri && origin.dataset.uri) || origin;
+}
+document.addEventListener('click', event => {
+  const source = event.target.closest('[data-source-details]');
+  if (source) {
+    showDetails(source);
+    return;
   }
-  slider.addEventListener('input',update);
-  image.decode().then(()=>{slider.disabled=false;update()}).catch(()=>{output.value='Image unavailable'});
-  controls.append(slider,output);
-  figure.append(image,canvas,controls);
-  return figure;
-}
-
-function renderImagePanel(p,word,category,selected,allowed,noise=false){body.replaceChildren();const currentDimensions=el('strong');body.append(noise?noiseComparison(p,currentDimensions):imageComparison(p),el('p',RecordArchive.code(p,window.ArchivePhotoContext.photos.length)),el('h2',p.title));window.appendImportAnalysis(body,p.analysis);body.append(el('h3','PIXEL HISTORY'));const pair=el('div');pair.className='pixel-comparison';const pixels=RecordArchive.pixelState(p);for(const [label,state]of [['Initial',pixels.initial],['Current',pixels.current]]){const cell=el('div');const value=label==='Current'&&noise?currentDimensions:el('strong');value.textContent=label==='Current'&&noise?'—':RecordArchive.dimensions(state);cell.append(el('p',label),value);pair.append(cell)}body.append(pair);const same=pixels.initial?.width===pixels.current?.width&&pixels.initial?.height===pixels.current?.height;if(!noise)body.append(el('p',same?'No change in measured pixel dimensions.':'Measured dimensions changed after image replacement.'));body.append(el('h3','KEYWORDS'));const terms=el('div');terms.className='image-info-keywords';for(const term of noise?['Noise']:[...new Set([word,...p.tagsEn])].filter(term=>allowed.has(term)))terms.append(el('span',term));body.append(terms.children.length?terms:el('p','No archive keywords on this node.'));if(category&&!/original image state/i.test(category)&&!noise)body.append(el('p',category));if(selected?._pathRecord){const r=selected._pathRecord;body.append(el('h3','SELECTED RELATIONSHIP'),el('p',r.relation==='semantic'?'Dashed · cross-image semantic link':'Solid · same-source evolution'));if(r.note)body.append(el('p',r.note));if(r.actor&&r.at)body.append(el('p',r.actor+' · '+RecordArchive.date(r.at)))}const record=el('a','Open editable image record');record.href='images.html#'+p.id;body.append(record);
- const cases=el('div');body.append(cases);
- Promise.all([Circulation.timeline(p.id),import('../circulation/operations.js')]).then(([rows,{operationGroups}])=>{
-  if(cases.isConnected)cases.replaceChildren(caseList(rows,word,operationGroups));
- }).catch(()=>{});
-}
-
-graph.addEventListener('focusin',e=>{if(e.target===preview){clearTimeout(hideTimer);return}const node=e.target.closest('.node');if(node)begin(node)});graph.addEventListener('focusout',e=>{if(activeNode&&!activeNode.contains(e.relatedTarget))deferHide()});graph.addEventListener('keydown',e=>{if(e.key==='Escape'){dismiss();return}if(e.key==='ArrowUp'&&preview.isConnected&&activeNode?.contains(e.target)){e.preventDefault();preview.focus()}});
-function addAccessibility(){for(const node of graph.querySelectorAll('.node')){if(node.hasAttribute('tabindex'))continue;node.tabIndex=0;node.setAttribute('role','button');node.setAttribute('aria-label',(node.querySelector('.node-label h2')?.textContent||'Source Image')+'. Hover or focus to preview the source image; press Arrow Up to focus the image.')}}new MutationObserver(addAccessibility).observe(graph,{childList:true,subtree:true});addAccessibility();window.addEventListener('blur',dismiss);
-
-window.addEventListener('archive-path-start',dismiss);
-
-document.addEventListener('click', async event=>{
-  if(!event.target.closest('[data-context-compare]'))return;
-  const p=await sourceReady;
-  if(!p?.src||panel.open)return;
-  renderImagePanel(p,'Context Migration','',null,await keywordBank);
-  dismiss();
-  panel.showModal();
-});
-
-sourceReady.then(p=>{if(p?.id===noisePhotoId&&p.src) document.body.dataset.noisePreview='available'});
-document.addEventListener('click',async event=>{
-  if(!event.target.closest('[data-noise-compare]'))return;
-  const p=await sourceReady;
-  if(!p?.src||p.id!==noisePhotoId||panel.open)return;
-  renderImagePanel(p,'Noise','',null,await keywordBank,true);
-  dismiss();
-  panel.showModal();
-});
-
-function caseList(rows,keyword,operationGroups) {
- const list=el('div');
- const matches=rows.filter(row=>row.number&&operationGroups(row.operations).some(group=>group.word===keyword));
- if(matches.length){
-  list.append(el('h3',keyword+' · '+matches.length+(matches.length===1?' case':' cases')));
-  for(const row of matches){
-   const link=el('button','V'+String(row.number).padStart(2,'0')+' · '+row.contributor);
-   link.onclick=()=>versionDetails(row,keyword);
-   list.append(link);
+  const node = event.target.closest('.map-container .node');
+  if (!node || event.target.closest('.path-port')) return;
+  const selected = window.archiveGraphController?.find(node.dataset.uri);
+  if (selected?._version) event.stopPropagation();
+  const label = node.querySelector('.node-label h2')?.textContent.trim();
+  const category = node.querySelector('.node-label h3')?.textContent.trim();
+  showDetails(node, selected, label, category);
+}, true);
+function labelNodes() {
+  for (const node of graph.querySelectorAll('.node:not([role="button"])')) {
+    node.tabIndex = 0;
+    node.setAttribute('role', 'button');
+    node.setAttribute('aria-controls', panel.id);
   }
- }
- return list;
 }
-async function versionDetails(v,keyword){
- const {operationGroups}=await import('../circulation/operations.js');
- const rows=await Circulation.timeline(v.rootPhotoId);
- const parent=rows.find(r=>r.versionId===v.parentVersionId);
- const title=r=>r.number?'V'+String(r.number).padStart(2,'0'):'Original';
- const im=el('img');im.src=v.imagePath;im.alt=title(v);
- const compare=el('select');compare.setAttribute('aria-label','Compare with');for(const r of [rows[0],...(parent?.number?[parent]:[])])compare.add(new Option('Compare with '+title(r),r.imagePath));
- const other=el('img');other.src=compare.value;other.alt='Comparison';compare.onchange=()=>other.src=compare.value;
- const share=el('button','Share'),links=el('div');share.onclick=async()=>{try{Circulation.shareLinks(links,await Circulation.share(v));}catch(e){links.textContent=e.message;}};
- top.firstChild.textContent='Recorded version';body.replaceChildren(el('h2',title(v)),im,el('p',[v.contributor,new Date(v.createdAt).toLocaleString(),v.outputDimensions.width+' × '+v.outputDimensions.height,'Parent '+title(parent)].join(' · ')),el('pre',JSON.stringify(v.operations,null,2)),compare,other,share,links);
- const history=el('a','Explore version history');history.href='images.html?version='+encodeURIComponent(v.versionId)+'#'+encodeURIComponent(v.rootPhotoId);body.append(history);
- if(keyword)body.append(caseList(rows,keyword,operationGroups));
- dismiss();if(!panel.open)panel.showModal();
-}
-document.addEventListener('click',e=>{
- if(e.target.closest('.path-port'))return;
- const n=e.target.closest('.map-container .node');
- const v=n&&window.archiveGraphController?.find(n.dataset.uri)?._version;
- if(v){e.preventDefault();e.stopImmediatePropagation();versionDetails(v,window.archiveGraphController.find(n.dataset.uri).title);}
-},true);
-panel.addEventListener('close',()=>{top.firstChild.textContent='Source Image';});
+new MutationObserver(labelNodes).observe(graph, {childList: true, subtree: true});
+labelNodes();
+graph.addEventListener('keydown', event => {
+  if (event.target.matches('.node') && ['Enter', ' '].includes(event.key)) {
+    event.preventDefault();
+    event.target.click();
+  }
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && !panel.hidden) closeDetails();
+});
