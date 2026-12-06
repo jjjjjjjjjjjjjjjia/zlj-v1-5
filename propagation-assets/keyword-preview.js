@@ -79,7 +79,7 @@ async function showDetails(origin, selected, label, category) {
 }
 const keywordPanel=document.querySelector('#circulation-keywords');
 const branchPlan={
- 'Context Migration':['Emotional Intervention','Information Addition & Removal'],
+ 'Context Migration':['Information Addition & Removal','Source Image','Emotional Intervention'],
  'Emotional Intervention':['Warmth','Nostalgia'],
  'Information Addition & Removal':['Annotation','Deletion'],
  'Visual Mutation':['Grain','Compression'],
@@ -94,6 +94,7 @@ const branchPlan={
 const groupIcons=['initiative','research','artifact','path','editing','context'];
 let vocabulary=[];
 function findGroup(word){
+ if(word==='Source Image')return {name:word,type:'home',words:[word]};
  return vocabulary.find(group=>group.name===word)||vocabulary.find(group=>group.words.includes(word));
 }
 function addSuggested(parent,word,group){
@@ -113,11 +114,14 @@ function choose(origin,node){
  if(!api?.isReady()||!node)return;
  const group=findGroup(node.title);
  const visited=new Set([node.title,...(node._suggestedTrail||[])]);
- const words=branchPlan[node.title]||[...(group?.words||[]),...vocabulary.map(item=>item.name)];
- for(const word of words.filter(word=>!visited.has(word)&&findGroup(word)).slice(0,2)){
-  addSuggested(node,word,findGroup(word));
+ if(node.title!=='Source Image'){
+  const positions=api.snapshot();
+  const words=new Set([...(branchPlan[node.title]||[]),...(group?.words||[]),...vocabulary.map(item=>item.name)]);
+  for(const word of [...words].filter(word=>!visited.has(word)&&findGroup(word)).slice(0,3)){
+   addSuggested(node,word,findGroup(word));
+  }
+  api.expandBranch(node.uri,positions);
  }
- api.focusBranch(node.uri);
  showDetails(origin,node,node.title,group?.name);
 }
 Promise.all([categories,window.ArchivePhotoReady]).then(([groups])=>{
@@ -135,17 +139,7 @@ Promise.all([categories,window.ArchivePhotoReady]).then(([groups])=>{
   const parent=()=>window.archiveGraphController?.find('nodes/'+group.slug);
   title.onclick=()=>choose(title,parent());
   item.append(title);
-  const words=el('div');words.className='circulation-keyword-words';
-  for(const word of group.words){
-   const button=el('button',word);
-   button.type='button';
-   button.onclick=()=>{
-    const base=parent();
-    if(base)choose(button,addSuggested(base,word,group));
-   };
-   words.append(button);
-  }
-  item.append(words);menu.append(item);
+  menu.append(item);
  }
  keywordPanel.append(menu);
 }).catch(()=>keywordPanel.replaceChildren(el('p','Keywords unavailable.')));

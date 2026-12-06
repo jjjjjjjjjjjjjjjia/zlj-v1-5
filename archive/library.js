@@ -70,13 +70,12 @@ function render(){
   const source=node('button','Source','source-link');
   source.type='button';source.setAttribute('aria-label','Source: '+p.title);source.onclick=open;
   meta.append(node('span','/'+formatCode(p.code,photos.length),'tile-meta'),source);
-  const circulation=node('a','Image circulation','maximize-link');
+  const circulation=node('a','↗','maximize-link');
+  circulation.title='Image circulation';
   circulation.href='index-of-class.html?'+new URLSearchParams({photo:p.id});
   circulation.setAttribute('aria-label','Image circulation: '+p.title);
-  const actions=node('div',null,'tile-actions');
-  if(p.kind==='web')actions.append(node('span','Web links','web-entry-label'));
-  actions.append(circulation);
-  card.append(tile,meta,actions);
+  meta.append(circulation);
+  card.append(tile,meta);
   return card;
  }));
  const resultCount=$('#result-count');resultCount.hidden=filter==='All'&&!q;
